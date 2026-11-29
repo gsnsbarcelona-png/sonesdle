@@ -1806,50 +1806,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Australia",
-        "es": "Son de Australia",
-        "en": "Are from Australia",
+        "id": "country:United States",
+        "es": "Son de Estados Unidos",
+        "en": "Are from United States",
         "players": [
-          "fbi",
-          "isles",
-          "srtty",
-          "fudge"
+          "zeyzal",
+          "yeon-sean-sung",
+          "gryffinn",
+          "dhokla"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Oh My God:2026",
-        "es": "Jugaron en Oh My God en 2026",
-        "en": "Played for Oh My God in 2026",
+        "id": "teamyear:Dplus Kia:2024",
+        "es": "Jugaron en Dplus Kia en 2024",
+        "en": "Played for Dplus Kia in 2024",
         "players": [
-          "re0",
-          "moham",
-          "starry",
-          "hery"
+          "aiming",
+          "showmaker",
+          "kingen",
+          "kellin"
         ]
       },
       {
         "level": 3,
-        "id": "title:PCS",
-        "es": "Campeones de la PCS",
-        "en": "PCS champions",
+        "id": "title:LCO",
+        "es": "Campeones de la LCO",
+        "en": "LCO champions",
         "players": [
-          "husha",
-          "woody",
-          "feng-chen-chun-feng",
-          "betty"
+          "daystar",
+          "scxtt",
+          "whynot",
+          "biopanther"
         ]
       },
       {
         "level": 4,
-        "id": "initial:U",
-        "es": "Su apodo empieza por U",
-        "en": "Nickname starts with U",
+        "id": "surname:Chen",
+        "es": "Se apellidan Chen",
+        "en": "Have the surname Chen",
         "players": [
-          "uniboy",
-          "upset",
-          "uzent",
-          "ucal"
+          "banye",
+          "ryan3",
+          "zhiqiuyi",
+          "breathe"
         ]
       }
     ]
@@ -2495,50 +2495,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:France",
-        "es": "Son de Francia",
-        "en": "Are from France",
+        "id": "team:Dplus Kia",
+        "es": "Juegan en Dplus Kia",
+        "en": "Play for Dplus Kia",
         "players": [
-          "caliste",
-          "isma",
-          "nuc",
-          "sheo"
+          "beryl",
+          "smash-shin-geum-jae",
+          "delight",
+          "lucid-choi-yong-hyeok"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:paiN Gaming:2026",
-        "es": "Jugaron en paiN Gaming en 2026",
-        "en": "Played for paiN Gaming in 2026",
+        "id": "teamyear:LNG Esports:2025",
+        "es": "Jugaron en LNG Esports en 2025",
+        "en": "Played for LNG Esports in 2025",
         "players": [
-          "robo",
-          "tinowns",
-          "titan",
-          "boal"
+          "haichao",
+          "weiwei",
+          "zika",
+          "zhuo"
         ]
       },
       {
         "level": 3,
-        "id": "roles:ADC:Support",
-        "es": "Han jugado de ADC y de Support",
-        "en": "Have played ADC and Support",
+        "id": "title:LTA",
+        "es": "Campeones de la LTA",
+        "en": "LTA champions",
         "players": [
-          "corejj",
-          "ayu-andrey-saraiva",
-          "wink",
-          "ycx"
+          "busio",
+          "yeon-sean-sung",
+          "apa-eain-stearns",
+          "inspired"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Oh My God:Team WE",
-        "es": "Pasaron por Oh My God y por Team WE",
-        "en": "Played for both Oh My God and Team WE",
+        "id": "initial:C",
+        "es": "Su apodo empieza por C",
+        "en": "Nickname starts with C",
         "players": [
-          "cube-dai-yi",
-          "heng",
-          "breathe",
-          "able"
+          "corejj",
+          "carzzy",
+          "crisp",
+          "caliste"
         ]
       }
     ]
@@ -3926,50 +3926,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Dplus Kia",
-        "es": "Juegan en Dplus Kia",
-        "en": "Play for Dplus Kia",
+        "id": "team:G2",
+        "es": "Juegan en G2",
+        "en": "Play for G2",
         "players": [
-          "lucid-choi-yong-hyeok",
-          "kanavi",
-          "career",
-          "smash-shin-geum-jae"
+          "hans-sama",
+          "send0o",
+          "labrov",
+          "brokenblade"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Bilibili Gaming:2024",
-        "es": "Jugaron en Bilibili Gaming en 2024",
-        "en": "Played for Bilibili Gaming in 2024",
+        "id": "teamyear:CTBC Flying Oyster:2026",
+        "es": "Jugaron en CTBC Flying Oyster en 2026",
+        "en": "Played for CTBC Flying Oyster in 2026",
         "players": [
-          "bin-chen-ze-bin",
-          "knight-zhuo-ding",
-          "elk",
-          "on"
+          "doggo",
+          "shad0w",
+          "rest",
+          "pout"
         ]
       },
       {
         "level": 3,
-        "id": "majors:LCS:LEC",
-        "es": "Han jugado en la LCS y en la LEC",
-        "en": "Have played in the LCS and the LEC",
+        "id": "title:LLA",
+        "es": "Campeones de la LLA",
+        "en": "LLA champions",
         "players": [
-          "brokenblade",
-          "ignar",
-          "rahel",
-          "busio"
+          "ackerman-gabriel-aparicio",
+          "ceo",
+          "keine",
+          "zothve"
         ]
       },
       {
         "level": 4,
-        "id": "initial:N",
-        "es": "Su apodo empieza por N",
-        "en": "Nickname starts with N",
+        "id": "surname:Chen",
+        "es": "Se apellidan Chen",
+        "en": "Have the surname Chen",
         "players": [
-          "nuc",
-          "nia-zou-guang-lu",
-          "namiru",
-          "naak-nako"
+          "bin-chen-ze-bin",
+          "dorian",
+          "banye",
+          "breathe"
         ]
       }
     ]
@@ -4456,26 +4456,26 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:DetonatioN FocusMe",
-        "es": "Juegan en DetonatioN FocusMe",
-        "en": "Play for DetonatioN FocusMe",
+        "id": "team:LOUD",
+        "es": "Juegan en LOUD",
+        "en": "Play for LOUD",
         "players": [
-          "citrus",
-          "woody",
-          "harp",
-          "rayfarky"
+          "youngjae",
+          "sinatra",
+          "route",
+          "curty"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:LOUD:2025",
-        "es": "Jugaron en LOUD en 2025",
-        "en": "Played for LOUD in 2025",
+        "id": "teamyear:RNG:2022",
+        "es": "Jugaron en RNG en 2022",
+        "en": "Played for RNG in 2022",
         "players": [
-          "curty",
-          "route",
-          "tinowns",
-          "gryffinn"
+          "bin-chen-ze-bin",
+          "breathe",
+          "gala",
+          "xiaohu"
         ]
       },
       {
@@ -4484,22 +4484,128 @@
         "es": "Han jugado de Mid y de Support",
         "en": "Have played Mid and Support",
         "players": [
+          "huhi",
           "nestea",
           "toplop",
-          "huhi",
           "erha"
         ]
       },
       {
         "level": 4,
-        "id": "initial:D",
-        "es": "Su apodo empieza por D",
-        "en": "Nickname starts with D",
+        "id": "initial:J",
+        "es": "Su apodo empieza por J",
+        "en": "Nickname starts with J",
         "players": [
-          "decade",
-          "deft",
-          "denathor",
-          "diable"
+          "junhao",
+          "jimien",
+          "jackies",
+          "junjia"
+        ]
+      }
+    ]
+  },
+  "2027-01-27": {
+    "id": "2027-01-27",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:United States",
+        "es": "Son de Estados Unidos",
+        "en": "Are from United States",
+        "players": [
+          "busio",
+          "fakegod",
+          "yeon-sean-sung",
+          "sajed"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Anyone's Legend:2022",
+        "es": "Jugaron en Anyone's Legend en 2022",
+        "en": "Played for Anyone's Legend in 2022",
+        "players": [
+          "xiaohao",
+          "betty",
+          "qiuqiu-zhang-ming",
+          "maple-huang-yi-tang"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCK",
+        "es": "Campeones de la LCK",
+        "en": "LCK champions",
+        "players": [
+          "bluffing",
+          "chovy",
+          "raptor-jeon-eo-jin",
+          "oner"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:LOUD:RED Canids",
+        "es": "Pasaron por LOUD y por RED Canids",
+        "en": "Played for both LOUD and RED Canids",
+        "players": [
+          "kaze-lucas-fe",
+          "mago",
+          "robo",
+          "rabelo"
+        ]
+      }
+    ]
+  },
+  "2027-01-28": {
+    "id": "2027-01-28",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:DetonatioN FocusMe",
+        "es": "Juegan en DetonatioN FocusMe",
+        "en": "Play for DetonatioN FocusMe",
+        "players": [
+          "woody",
+          "fisher-lee-jeong-tae",
+          "momo-sora-tobita",
+          "harp"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "debut:2016",
+        "es": "Debutaron en 2016",
+        "en": "Debuted in 2016",
+        "players": [
+          "tactical",
+          "titan",
+          "cuzz",
+          "skeanz"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LTA",
+        "es": "Campeones de la LTA",
+        "en": "LTA champions",
+        "players": [
+          "massu",
+          "gakgos",
+          "quad",
+          "impact"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:LNG Esports:Oh My God",
+        "es": "Pasaron por LNG Esports y por Oh My God",
+        "en": "Played for both LNG Esports and Oh My God",
+        "players": [
+          "haichao",
+          "ale",
+          "alley",
+          "xiaofang"
         ]
       }
     ]
