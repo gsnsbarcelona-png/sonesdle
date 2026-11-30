@@ -11,22 +11,22 @@ import { getResults, computeStats, today } from '../../shared/auth.js';
 // ── Traducciones estáticas del HTML ─────────────────────────
 const STATIC = {
   es: {
-    headerSub: 'Completa las 9 casillas · Pro Players',
+    headerSub: 'Completa las 9 casillas',
     daily: 'Reto diario', free: 'Modo libre',
     placeholder: 'Nombre del pro player…',
     confirm: 'Confirmar', cancel: 'Cancelar',
-    victory: '¡Victoria!', victorySub: 'Todas las casillas completadas', playAgain: 'Jugar de nuevo',
-    gameOver: 'Game Over', gameOverSub: 'Se acabaron las vidas', tryAgain: 'Intentar de nuevo',
+    victory: '¡Victoria!', playAgain: 'Jugar de nuevo',
+    gameOver: 'Game Over', tryAgain: 'Intentar de nuevo',
     seeSolutions: 'Ver soluciones', seeBoard: 'Ver tablero', share: 'Compartir', shareX: 'Compartir en X',
     freePlay: 'Jugar modo libre', copied: '¡Copiado!', streak: 'Racha', best: 'Mejor',
   },
   en: {
-    headerSub: 'Fill all 9 cells · Pro Players',
+    headerSub: 'Fill all 9 cells',
     daily: 'Daily', free: 'Free play',
     placeholder: 'Pro player name…',
     confirm: 'Confirm', cancel: 'Cancel',
-    victory: 'Victory!', victorySub: 'All cells completed', playAgain: 'Play again',
-    gameOver: 'Game Over', gameOverSub: 'Out of lives', tryAgain: 'Try again',
+    victory: 'Victory!', playAgain: 'Play again',
+    gameOver: 'Game Over', tryAgain: 'Try again',
     seeSolutions: 'See solutions', seeBoard: 'See board', share: 'Share', shareX: 'Share on X',
     freePlay: 'Play free mode', copied: 'Copied!', streak: 'Streak', best: 'Best',
   },
