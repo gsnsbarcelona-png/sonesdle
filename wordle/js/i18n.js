@@ -2,7 +2,7 @@ import { getLang } from '../../shared/lang.js';
 
 export const T = {
   es: {
-    headerSub: 'Adivina el nombre del pro player · 6 intentos',
+    headerSub: 'Adivina el pro player en 6 intentos',
     daily: 'Reto diario', free: 'Modo libre',
     share: 'Compartir', shareX: 'Compartir en X', again: 'Otra palabra', close: 'Cerrar',
     allLeagues: 'Todas',
@@ -20,7 +20,7 @@ export const T = {
     todayLetters: n => `Hoy: ${n} letras`,
   },
   en: {
-    headerSub: 'Guess the pro player’s name · 6 tries',
+    headerSub: 'Guess the pro player in 6 tries',
     daily: 'Daily', free: 'Free play',
     share: 'Share', shareX: 'Share on X', again: 'New word', close: 'Close',
     allLeagues: 'All',

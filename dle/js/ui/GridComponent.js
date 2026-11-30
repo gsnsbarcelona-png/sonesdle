@@ -17,8 +17,8 @@ const ICONS = {
 };
 
 const COLUMN_KEYS = [
-  { key: 'colPlayer',   icon: '',    tip: 'tipPlayer',   hard: true  },
-  { key: 'colCountry',  icon: ICONS.globe,  tip: 'tipCountry',  hard: true  },
+  { key: 'colPlayer',   icon: '',    tip: null,          hard: true  },
+  { key: 'colCountry',  icon: ICONS.globe,  tip: null,          hard: true  },
   { key: 'colLeague',   icon: ICONS.league,  tip: 'tipLeague',   hard: false },
   { key: 'colPosition', icon: ICONS.pos,  tip: 'tipPosition', hard: true  },
   { key: 'colTitles',   icon: ICONS.award,  tip: 'tipTitles',   hard: true  },
@@ -104,7 +104,7 @@ export class GridComponent {
 
     const cols = this.#hardMode ? COLUMN_KEYS.filter(c => c.hard !== false) : COLUMN_KEYS;
     this.#headerEl.innerHTML = cols.map(col => `
-      <div class="col-header col-tip" data-tip="${t(col.tip)}">
+      <div class="col-header${col.tip ? ' col-tip' : ''}"${col.tip ? ` data-tip="${t(col.tip)}"` : ''}>
         ${col.icon ? `<span class="col-icon">${col.icon}</span>` : ''}
         <span class="col-label">${t(col.key)}</span>
       </div>
