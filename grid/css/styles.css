@@ -137,9 +137,6 @@ h1 {
 .victory-icon { color:var(--gold); }
 .gameover-icon { color:var(--red); }
 .end-title { font-family:var(--font-display); font-size:2.6rem; font-weight:700; line-height:1.05; color:var(--text); letter-spacing:.02em; text-transform:uppercase; margin-bottom:8px; }
-.end-sub { font-family:var(--font-mono); font-size:.78rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; margin-bottom:28px; }
-.end-sub.teal { color:var(--teal); }
-.end-sub.red  { color:var(--danger); }
 /* Racha del reto diario: va justo debajo del subtítulo, que deja su margen para ella */
 .end-streak { font-family:var(--font-mono); font-size:.74rem; font-weight:600; color:var(--gold); letter-spacing:.1em; text-transform:uppercase; margin:-16px 0 22px; }
 /* Botones de las pantallas de fin: el principal va relleno, el resto con borde */
