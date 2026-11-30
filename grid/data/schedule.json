@@ -1342,5 +1342,53 @@
       "fnatic",
       "worlds"
     ]
+  },
+  "2027-01-26": {
+    "cols": [
+      "mid",
+      "champ",
+      "top"
+    ],
+    "rows": [
+      "t1",
+      "european",
+      "edg"
+    ]
+  },
+  "2027-01-27": {
+    "cols": [
+      "kt",
+      "geng",
+      "korean"
+    ],
+    "rows": [
+      "worlds",
+      "jungle",
+      "champ"
+    ]
+  },
+  "2027-01-28": {
+    "cols": [
+      "lpl",
+      "damwon",
+      "adc"
+    ],
+    "rows": [
+      "msi",
+      "worlds",
+      "kt"
+    ]
+  },
+  "2027-01-29": {
+    "cols": [
+      "drx",
+      "msi",
+      "worlds"
+    ],
+    "rows": [
+      "kt",
+      "lec",
+      "damwon"
+    ]
   }
 }

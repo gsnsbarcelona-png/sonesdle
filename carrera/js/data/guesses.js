@@ -348,7 +348,6 @@ export const GUESSES = [
   {"name": "Heng", "position": "Jungle", "debut": 2020, "teams": ["Young Miracles", "Team WE", "Oh My God", "LGD Gaming"]},
   {"name": "Hermes (Kim Kang-hwan)", "position": "Bot", "debut": 2012, "teams": ["MVP Blue", "CJ Entus Frost", "CJ Entus Blaze", "Team OLYMPUS"]},
   {"name": "Heru", "position": "Mid", "debut": 2021, "teams": ["Afreeca Freecs Academy", "Kwangdong Freecs Academy", "Dplus Kia Youth", "T1 Rookies", "T1 Esports Academy Rookies", "Bilibili Gaming Junior", "ThunderTalk Gaming"]},
-  {"name": "Hery", "position": "Top", "debut": 2019, "teams": ["EDward Gaming", "EDward Gaming Youth Team", "Ultra Prime Academy", "Ultra Prime", "Anyone's Legend", "Oh My God"]},
   {"name": "Hetong", "position": "Mid", "debut": 2014, "teams": ["Vici Point Gaming", "Vici Potential Gaming", "Vici Gaming", "Unlimited Potential"]},
   {"name": "Hiiva", "position": "Support", "debut": 2013, "teams": ["RCTIC eSports", "Heavy Botlane", "Gamers2", "Denial eSports EU", "Renegades: Banditos", "Team Forge", "Millenium", "Misfits Gaming", "Ninjas in Pyjamas", "Misfits Premier", "Origen", "Munster Rugby Gaming"]},
   {"name": "Hirishin", "position": "Top", "debut": 2012, "teams": ["The Salad Bar"]},
