@@ -4609,5 +4609,58 @@
         ]
       }
     ]
+  },
+  "2027-01-29": {
+    "id": "2027-01-29",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:BNK FEARX",
+        "es": "Juegan en BNK FEARX",
+        "en": "Play for BNK FEARX",
+        "players": [
+          "vincenzo-ha-seung-min",
+          "clear-song-hyeon-min",
+          "thanatos-park-seung-gyu",
+          "noah-oh-hyeon-taek"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Oh My God:2024",
+        "es": "Jugaron en Oh My God en 2024",
+        "en": "Played for Oh My God in 2024",
+        "players": [
+          "xiaofang",
+          "starry",
+          "linfeng",
+          "ppgod"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LFL",
+        "es": "Campeones de la LFL",
+        "en": "LFL champions",
+        "players": [
+          "skewmond",
+          "lyncas",
+          "vladi",
+          "parus"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Cloud9:Dignitas",
+        "es": "Pasaron por Cloud9 y por Dignitas",
+        "en": "Played for both Cloud9 and Dignitas",
+        "players": [
+          "sheiden",
+          "isles",
+          "zven",
+          "palafox"
+        ]
+      }
+    ]
   }
 }
