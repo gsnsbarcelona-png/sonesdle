@@ -1390,5 +1390,65 @@
       "lec",
       "damwon"
     ]
+  },
+  "2027-01-30": {
+    "cols": [
+      "support",
+      "champ",
+      "lck"
+    ],
+    "rows": [
+      "lcs",
+      "c9",
+      "edg"
+    ]
+  },
+  "2027-01-31": {
+    "cols": [
+      "drx",
+      "worlds",
+      "lpl"
+    ],
+    "rows": [
+      "kt",
+      "t1",
+      "jungle"
+    ]
+  },
+  "2027-02-01": {
+    "cols": [
+      "geng",
+      "t1",
+      "lpl"
+    ],
+    "rows": [
+      "msi",
+      "top",
+      "drx"
+    ]
+  },
+  "2027-02-02": {
+    "cols": [
+      "lec",
+      "jungle",
+      "adc"
+    ],
+    "rows": [
+      "drx",
+      "champ",
+      "korean"
+    ]
+  },
+  "2027-02-03": {
+    "cols": [
+      "tsm",
+      "top",
+      "jungle"
+    ],
+    "rows": [
+      "lck",
+      "champ",
+      "european"
+    ]
   }
 }
