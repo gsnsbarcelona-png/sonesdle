@@ -7,10 +7,6 @@
     "n": "113",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/VGIA_113_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210823191651"
   },
-  "13": {
-    "n": "13",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f9/MKF_13_2026_Split_2.webp/revision/latest/scale-to-width-down/160?cb=20260624043743"
-  },
   "1jiang": {
     "n": "1Jiang",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/96/UP_1Jiang_Demacia_Cup_2024.png/revision/latest/scale-to-width-down/160?cb=20241217164636"
@@ -18,6 +14,10 @@
   "1xn": {
     "n": "1xn",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/63/TT_1xn_Demacia_Cup_2024.png/revision/latest/scale-to-width-down/160?cb=20241217163131"
+  },
+  "2274": {
+    "n": "2274",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/35/CFO_2274_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124181352"
   },
   "369": {
     "n": "369",
@@ -55,6 +55,10 @@
     "n": "Adam",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b5/RGE_Adam_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250125185610"
   },
+  "add": {
+    "n": "ADD",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/96/SN_ADD_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210303141440"
+  },
   "adler": {
     "n": "Adler",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/AdlerCass_2026_Split_1.png/revision/latest/scale-to-width-down/118?cb=20260224062604"
@@ -75,6 +79,10 @@
     "n": "Afriibi",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9b/ZTA_Afriibi_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250726152140"
   },
+  "aggress1on": {
+    "n": "Aggress1on",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/13/DTG_Aggress1on_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220605094052"
+  },
   "ahn": {
     "n": "Ahn",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/VGP_Ahn_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20200609233920"
@@ -86,10 +94,6 @@
   "aiming": {
     "n": "Aiming",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cd/BLG_Aiming_2021_Split_1_New.png/revision/latest/scale-to-width-down/160?cb=20210224041737"
-  },
-  "airren": {
-    "n": "Airren",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/13/GVU_Airren_2022.jpg/revision/latest/scale-to-width-down/160?cb=20220208214036"
   },
   "akaje": {
     "n": "AKaJe",
@@ -107,6 +111,10 @@
     "n": "Alley",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9c/LNG_Alley_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250109143753"
   },
+  "aloned": {
+    "n": "Aloned",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7d/RISE_Aloned_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240604015955"
+  },
   "alvaro-alvaro-fernandez": {
     "n": "Alvaro",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/21/MRS_Alvaro_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230529182720"
@@ -118,10 +126,6 @@
   "angel-xiang-tao": {
     "n": "Angel",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/02/WBG_Angel_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220109035203"
-  },
-  "ankichi": {
-    "n": "Ankichi",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c0/ZYL_Ankichi_2022_Opening.png/revision/latest/scale-to-width-down/160?cb=20220211055500"
   },
   "aomine": {
     "n": "Aomine",
@@ -142,6 +146,10 @@
   "archer-lee-keun-hee": {
     "n": "Archer",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b7/XTN_Archer_2022_Opening.png/revision/latest/scale-to-width-down/160?cb=20220129011610"
+  },
+  "aress": {
+    "n": "Aress",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8d/TS.A_Aress_ASCI_2023.png/revision/latest/scale-to-width-down/160?cb=20230903080607"
   },
   "aria-lee-ga-eul": {
     "n": "Aria",
@@ -215,6 +223,10 @@
     "n": "Bala",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bb/CWE_Bala_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240608063308"
   },
+  "bananitoo": {
+    "n": "Bananitoo",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/be/GOAL_Bananitoo_2022_Spring.png/revision/latest/scale-to-width-down/160?cb=20220426153637"
+  },
   "banye": {
     "n": "banye",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/68/OMGA_banye_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065537"
@@ -227,6 +239,10 @@
     "n": "Bdd",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d5/NS_Bdd_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220619004015"
   },
+  "beichuan": {
+    "n": "Beichuan",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0a/BLG_Beichuan_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250502160831"
+  },
   "bejjaniii": {
     "n": "Bejjaniii",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c7/BSC_Bejjaniii_2022.png/revision/latest/scale-to-width-down/160?cb=20220616234901"
@@ -234,6 +250,10 @@
   "beni-gabriel-domingues": {
     "n": "Beni",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/PRATT_Beni_2025.png/revision/latest/scale-to-width-down/160?cb=20250916133330"
+  },
+  "berr": {
+    "n": "Berr",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2c/DRX.C_BeRr_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240618151439"
   },
   "berserker-kim-min-cheol": {
     "n": "Berserker",
@@ -263,10 +283,6 @@
     "n": "Biskoo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/Bisko.png/revision/latest/scale-to-width-down/160?cb=20191220025610"
   },
-  "bitse": {
-    "n": "Bitse",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9b/DMG_Bitse_2024.png/revision/latest/scale-to-width-down/160?cb=20241021100226"
-  },
   "blaber": {
     "n": "Blaber",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/OCN_Blaber_2017_SG.png/revision/latest/scale-to-width-down/160?cb=20180114022513"
@@ -282,10 +298,6 @@
   "boal": {
     "n": "Boal",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b2/KBM_Bankai_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200129163701"
-  },
-  "bobista": {
-    "n": "bobista",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/ESB_bobista_2024_Split_3.png/revision/latest/scale-to-width-down/160?cb=20241010200815"
   },
   "boda": {
     "n": "Boda",
@@ -335,9 +347,17 @@
     "n": "Bruce (Bruce Scott)",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/08/FL_Bruce_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260126162839"
   },
+  "buggax": {
+    "n": "Buggax",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d3/TK_Buggax_2023_Opening.png/revision/latest/scale-to-width-down/160?cb=20230126011625"
+  },
   "bugi": {
     "n": "Bugi",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a5/M17_Bugi_2018_Split_2.png/revision/latest/scale-to-width-down/160?cb=20180928160414"
+  },
+  "bull": {
+    "n": "Bull",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/80/NS.C_Bull_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210129170408"
   },
   "bulldog-lee-tae-young": {
     "n": "BuLLDoG",
@@ -381,7 +401,7 @@
   },
   "canyon": {
     "n": "Canyon",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/56/DWG_Canyon_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190722060534"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/55/GEN_Canyon_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260122171322"
   },
   "care": {
     "n": "Care",
@@ -395,6 +415,10 @@
     "n": "CarioK",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/PNG_Cariok_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240604183239"
   },
+  "carlsen": {
+    "n": "Carlsen",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c5/TH_Carlsen_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250810162230"
+  },
   "carnage-vasilis-syrianos": {
     "n": "Carnage",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/TP_Carnage_2023.jpg/revision/latest/scale-to-width-down/160?cb=20240214132307"
@@ -403,13 +427,21 @@
     "n": "Carry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cd/SUP_Carry_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240618161428"
   },
-  "carve": {
-    "n": "Carve",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/AUR_Carve_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200128153755"
-  },
   "carzzy": {
     "n": "Carzzy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/VIT_Carzzy_2026_Split_3.png/revision/latest/scale-to-width-down/160?cb=20260724192352"
+  },
+  "casting": {
+    "n": "Casting",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/df/KT.C_Casting_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20251117134812"
+  },
+  "castle-cho-hyeon-seong": {
+    "n": "Castle",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/50/KT.C_Castle_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230614023441"
+  },
+  "celest": {
+    "n": "Celest",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c2/IE_Celest_LCP_WC_25.png/revision/latest/scale-to-width-down/160?cb=20250827133129"
   },
   "ceo": {
     "n": "ceo",
@@ -431,6 +463,10 @@
     "n": "Challenq",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4a/G3V_Challenq_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260616220750"
   },
+  "charlington": {
+    "n": "Charlington",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e6/ZEN_Esports_Charlington_VCS_Summer_2026.png/revision/latest/scale-to-width-down/160?cb=20260519063138"
+  },
   "cheng9": {
     "n": "Cheng9",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/ce/WP_Cheng9_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240121112704"
@@ -442,6 +478,10 @@
   "chibolo": {
     "n": "Chibolo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/08/Chibolo_2026.png/revision/latest/scale-to-width-down/160?cb=20260903163718"
+  },
+  "chich1": {
+    "n": "ChiCh1",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0a/PSG.A_ChiCh1_ASCI_2023.png/revision/latest/scale-to-width-down/160?cb=20230903084232"
   },
   "chico-hibiki-yamane": {
     "n": "chico",
@@ -475,10 +515,6 @@
     "n": "Click",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/SMS_Click_PG_Nationals_2020_Summer.jpg/revision/latest/scale-to-width-down/160?cb=20200914150836"
   },
-  "climber": {
-    "n": "Climber",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/YN_climber_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230202130146"
-  },
   "cloud-moon-hyeon-ho": {
     "n": "Cloud",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/T1.EA_Cloud_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124040640"
@@ -495,14 +531,6 @@
     "n": "cody",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/06/UCH_Cody_2020_Opening.png/revision/latest/scale-to-width-down/160?cb=20200225213247"
   },
-  "color": {
-    "n": "Color",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/36/Z10_Color_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230216191817"
-  },
-  "comp": {
-    "n": "Comp",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/17/VIT_Comp_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210121120405"
-  },
   "contractz": {
     "n": "Contractz",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/SR_Contractz_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124041841"
@@ -510,6 +538,10 @@
   "corejj": {
     "n": "CoreJJ",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f8/TL_CoreJJ_Worlds_2021.png/revision/latest/scale-to-width-down/160?cb=20211014015148"
+  },
+  "courage-jeon-hyun-min": {
+    "n": "Courage",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ea/SHG_Courage_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250413085259"
   },
   "cpm": {
     "n": "CPM",
@@ -534,6 +566,10 @@
   "crisp": {
     "n": "Crisp",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/FPX_Crisp_2019_WC_2.png/revision/latest/scale-to-width-down/160?cb=20191110122206"
+  },
+  "croco": {
+    "n": "Croco",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f4/WNS_Croco_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250426093821"
   },
   "crush-leonardo-braga": {
     "n": "Crush",
@@ -583,6 +619,14 @@
     "n": "Daglas",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c6/VIT_Daglas_2023_Split_3.png/revision/latest/scale-to-width-down/160?cb=20231123140135"
   },
+  "dajor": {
+    "n": "Dajor",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/41/AST_Dajor_2021.png/revision/latest/scale-to-width-down/93?cb=20211118151009"
+  },
+  "dani-daniel-gomez-martinez": {
+    "n": "Dani",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/LUA_Dani_2026_Split_2.webp/revision/latest/scale-to-width-down/160?cb=20260624043734"
+  },
   "dardoch": {
     "n": "Dardoch",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a1/TSM_Dardoch_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200126160422"
@@ -602,6 +646,10 @@
   "daystar": {
     "n": "Daystar",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/07/TB_Daystar_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230628131510"
+  },
+  "ddahyuk": {
+    "n": "DDahyuk",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/LSB.Y_DDahyuk_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230614023929"
   },
   "deadly": {
     "n": "Deadly",
@@ -625,7 +673,7 @@
   },
   "deft": {
     "n": "Deft",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c5/SG_Blue_Deft.png/revision/latest/scale-to-width-down/160?cb=20170802115851"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/51/SSB_Deft_2014_WCS.png/revision/latest/scale-to-width-down/160?cb=20250421135834"
   },
   "dehaste": {
     "n": "Dehaste",
@@ -642,6 +690,10 @@
   "denathor": {
     "n": "Denathor",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e3/WU_Denathor_2023.PNG/revision/latest/scale-to-width-down/160?cb=20231207010045"
+  },
+  "denvoksne": {
+    "n": "DenVoksne",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/05/USE_DenVoksne_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250216164015"
   },
   "denyk": {
     "n": "denyk",
@@ -675,17 +727,17 @@
     "n": "Diamondprox",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7c/UOL_Diamond_2016_Spring.png/revision/latest/scale-to-width-down/160?cb=20170802162623"
   },
-  "dice-hong-do-hyeon": {
-    "n": "DICE",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fd/QT_DICE_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250428053916"
-  },
-  "didi-mariano-masolini": {
-    "n": "DiDi",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/WAP_Didi_AC_2024.png/revision/latest/scale-to-width-down/160?cb=20240916211321"
+  "dibu": {
+    "n": "dibu",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/01/S1_dibu_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200115235322"
   },
   "dimitry": {
     "n": "Dimitry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/XTN_Dimitry_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210618152933"
+  },
+  "dinai": {
+    "n": "Dinai",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/77/BRO.C_Dinai_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260122150004"
   },
   "dinastik": {
     "n": "Dinastik",
@@ -709,7 +761,7 @@
   },
   "doinb": {
     "n": "Doinb",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/42/QG_Doinb_2016_Spring.png/revision/latest/scale-to-width-down/160?cb=20170802100350"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e7/BYG_Doinb_Legend_Cup_Season_2.png/revision/latest/scale-to-width-down/160?cb=20241115170917"
   },
   "domoles": {
     "n": "Domoles",
@@ -718,6 +770,10 @@
   "dooly": {
     "n": "Dooly",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c4/GEN.GA_Dooly_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240306144000"
+  },
+  "doppler-eduardo-bomfim": {
+    "n": "Doppler",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/Doppler_%28Eduardo_Bomfim%29.png/revision/latest/scale-to-width-down/160?cb=20250410030033"
   },
   "doran-choi-hyeon-jun": {
     "n": "Doran",
@@ -731,9 +787,9 @@
     "n": "Doss",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8f/KIYF_Doss_2018_Spring.jpg/revision/latest/scale-to-width-down/121?cb=20180201064118"
   },
-  "dragoon": {
-    "n": "Dragoon",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e6/Dragoonsmash.PNG/revision/latest/scale-to-width-down/160?cb=20200120062446"
+  "dresscode": {
+    "n": "dresscode",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/22/V3_dresscode_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230131172133"
   },
   "driver": {
     "n": "Driver",
@@ -759,10 +815,6 @@
     "n": "Dzeffry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7a/ESB.A_Dzeffry_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240512121844"
   },
-  "easylove": {
-    "n": "Easylove",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c5/GAM_Easylove_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180126170310"
-  },
   "eddie": {
     "n": "Eddie",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7a/TSW_Eddie_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260721172242"
@@ -775,17 +827,29 @@
     "n": "Eggsy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2e/WS_Eggsy_2022_Opening.png/revision/latest/scale-to-width-down/160?cb=20220226083916"
   },
-  "elio": {
-    "n": "Elio",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b6/SGW_Elio_VCS_26_Finals.png/revision/latest/scale-to-width-down/160?cb=20260914023536"
+  "el-jeon-seong-hyeon": {
+    "n": "EL",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/69/QT_EL_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250428054006"
+  },
+  "elative": {
+    "n": "Elative",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ef/UWS_Elative_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260411140227"
   },
   "elk": {
     "n": "Elk",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b2/WE_Elk_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210604183933"
   },
+  "ellam": {
+    "n": "Ellam",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/95/NSR_Ellam_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220619010828"
+  },
   "ellim": {
     "n": "Ellim",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0f/SG_Ellim_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240420142415"
+  },
+  "elramir": {
+    "n": "Elramir",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6d/SUPA_elramir_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190116162857"
   },
   "elyoya": {
     "n": "Elyoya",
@@ -807,6 +871,10 @@
     "n": "Enga",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3b/UND_Enga_Opening_2020.png/revision/latest/scale-to-width-down/160?cb=20200213035114"
   },
+  "enoch": {
+    "n": "Enoch",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/65/STR_Enoch_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220120161422"
+  },
   "envy-bruno-farias": {
     "n": "Envy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a4/RED_Envy_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230617100746"
@@ -826,6 +894,10 @@
   "esko": {
     "n": "Esko",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2a/OVA_Esko_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220723133930"
+  },
+  "execute": {
+    "n": "Execute",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3c/RGE_Execute_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250125185613"
   },
   "exofeng": {
     "n": "Exofeng",
@@ -847,10 +919,6 @@
     "n": "fabFabulous",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b7/SUP_fabFabulous_Worlds_2018.png/revision/latest/scale-to-width-down/160?cb=20240813152805"
   },
-  "faded-anastasios-koutsouras": {
-    "n": "Faded",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b2/GSMC_Faded_2022_Spring.png/revision/latest/scale-to-width-down/160?cb=20220423165609"
-  },
   "fakegod": {
     "n": "FakeGod",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/SR_FakeGod_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240204150837"
@@ -858,14 +926,6 @@
   "faker": {
     "n": "Faker",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9c/T1_Faker_Worlds_2021.png/revision/latest/scale-to-width-down/160?cb=20211115031152"
-  },
-  "fame": {
-    "n": "Fame",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/GSMC_Fame_2026.png/revision/latest/scale-to-width-down/160?cb=20260125141616"
-  },
-  "farfetch": {
-    "n": "Farfetch",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cd/MISA_Farfetch_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240618160637"
   },
   "fate-yoo-su-hyeok": {
     "n": "FATE",
@@ -882,6 +942,10 @@
   "feisty": {
     "n": "Feisty",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d6/LOS_Feisty_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260729214051"
+  },
+  "felkros": {
+    "n": "Felkros",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1a/MYN_Felkros_2022_Closing.png/revision/latest/scale-to-width-down/160?cb=20220527005141"
   },
   "feng-chen-chun-feng": {
     "n": "Feng",
@@ -911,6 +975,10 @@
     "n": "Flandre",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/SS_Flandre_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190108162919"
   },
+  "flare-luiz-felipe-lobo": {
+    "n": "Flare",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/RISE_Flare.png/revision/latest/scale-to-width-down/160?cb=20240423032525"
+  },
   "flauren": {
     "n": "Flauren",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/65/DCG_Flauren_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124180208"
@@ -927,21 +995,17 @@
     "n": "FoFo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6b/WE_FoFo_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240121162337"
   },
-  "fooneses": {
-    "n": "Fooneses",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/A41G_Fooneses_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20251102140357"
-  },
   "foreigner": {
     "n": "Foreigner",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a3/ForeignerCam.png/revision/latest/scale-to-width-down/160?cb=20220401140336"
   },
-  "fortu": {
-    "n": "Fortu",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/WAP_Fortu_2025_Split_1.JPG/revision/latest/scale-to-width-down/160?cb=20250328032234"
+  "fornoreason": {
+    "n": "Fornoreason",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0d/USE_Fornoreason_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250216164019"
   },
   "frog-lee-min-hoi": {
     "n": "Frog",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/DRX.C_Frog_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260122165604"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/DRX.C_Frog_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261211144602"
   },
   "frosty-jose-eduardo": {
     "n": "frosty",
@@ -954,10 +1018,6 @@
   "fudge": {
     "n": "Fudge",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8b/SR_Fudge_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124041846"
-  },
-  "fun-k3y": {
-    "n": "Fun K3y",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/50/USE_Fun_k3y_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230121145947"
   },
   "fuuu": {
     "n": "Fuuu",
@@ -995,10 +1055,6 @@
     "n": "GertrudeThePony",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cf/WLG_Gertrude_2025.png/revision/latest/scale-to-width-down/136?cb=20250830143125"
   },
-  "ghost-jang-yong-jun": {
-    "n": "Ghost",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/CJ_Ghost_2016_Spring.png/revision/latest/scale-to-width-down/160?cb=20170801173215"
-  },
   "giankios": {
     "n": "Giankios",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/38/WAP_GianKios_2023_Opening.png/revision/latest/scale-to-width-down/160?cb=20230120081520"
@@ -1015,13 +1071,9 @@
     "n": "Giyuu",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/RA%27AD_Giyuu_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20221105211649"
   },
-  "gjones": {
-    "n": "Gjones",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ab/Gjones.png/revision/latest/scale-to-width-down/160?cb=20260520182728"
-  },
   "gloryy": {
     "n": "Gloryy",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/60/PER_Glory_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20200623170603"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3e/TW_Gloryy_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240403203836"
   },
   "goliath-kim-hyo-min": {
     "n": "Goliath",
@@ -1031,6 +1083,10 @@
     "n": "Goot",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bb/FUR_Goot_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210601171638"
   },
+  "gori": {
+    "n": "Gori",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/82/SKT_Gori_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190609112532"
+  },
   "grave": {
     "n": "Grave",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1e/ULF_Grave_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250418200650"
@@ -1039,9 +1095,9 @@
     "n": "Grell",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0a/D9_Grell_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180908041150"
   },
-  "grevthar": {
-    "n": "Grevthar",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d4/VKS_Grevthar_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230617095613"
+  "griffin-raymond-griffin": {
+    "n": "Griffin",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/89/CLG_Griffin_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210331162953"
   },
   "gryffinn": {
     "n": "Gryffinn",
@@ -1075,13 +1131,13 @@
     "n": "H4cker",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/84/UP_H4cker_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240121162350"
   },
+  "haetae": {
+    "n": "Haetae",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8d/T1.EA_Haetae_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124040645"
+  },
   "haichao": {
     "n": "haichao",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/13/OMG_haichao_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260328181510"
-  },
-  "hakari": {
-    "n": "Hakari",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/Hakari.png/revision/latest/scale-to-width-down/160?cb=20240715172646"
   },
   "halo": {
     "n": "Halo",
@@ -1089,7 +1145,7 @@
   },
   "hambak": {
     "n": "HamBak",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/31/LSB.C_HamBak_2022_Split_2.png/revision/latest/scale-to-width-down/139?cb=20221208155736"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/36/SEN_HamBak_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260131091812"
   },
   "hammock": {
     "n": "HammocK",
@@ -1111,13 +1167,17 @@
     "n": "Harp",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2b/ESC_Harp_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250425183956"
   },
+  "harpoon": {
+    "n": "HARPOON",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/ce/Z10_HARPOON_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240116100742"
+  },
   "hatred-veselin-popov": {
     "n": "Hatred",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/WKZ_Hatred_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200130160450"
   },
   "hauz": {
     "n": "Hauz",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/45/INTZ_Hauz_2018_Split_2.png/revision/latest/scale-to-width-down/160?cb=20181120224839"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3d/RNS_HAUZ_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210311182357"
   },
   "hazel-costin-pestritu": {
     "n": "Hazel",
@@ -1131,17 +1191,9 @@
     "n": "Heru",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/84/TT_Heru_Demacia_Cup_2025.png/revision/latest/scale-to-width-down/160?cb=20251218163716"
   },
-  "hidan": {
-    "n": "Hidan",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/39/VK_Hidan_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20200629234634"
-  },
   "hika": {
     "n": "Hika",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/65/EBG_Hika_2021_Opening.png/revision/latest/scale-to-width-down/160?cb=20210313104244"
-  },
-  "hirit": {
-    "n": "HiRit",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8d/MSF_HiRit_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220305184045"
   },
   "hiro02": {
     "n": "Hiro02",
@@ -1154,6 +1206,10 @@
   "hizto": {
     "n": "Hizto",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7a/TSW_Hizto_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260721172251"
+  },
+  "hollow-joao-mesquita": {
+    "n": "Hollow",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/10/ST_Hollow_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260223014141"
   },
   "holo-tsang-dek-lam": {
     "n": "Holo",
@@ -1171,6 +1227,14 @@
     "n": "Hope",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/12/WE_Hope_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230530061858"
   },
+  "horange": {
+    "n": "HorangE",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fe/GEN.GA_HorangE_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240306143956"
+  },
+  "howling": {
+    "n": "Howling",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a2/LSB.C_Howling_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210129170348"
+  },
   "hoya": {
     "n": "HOYA",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e2/TT_HOYA_Demacia_Cup_2024.png/revision/latest/scale-to-width-down/160?cb=20241217163135"
@@ -1178,6 +1242,10 @@
   "huhi": {
     "n": "huhi",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/SEN_huhi_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124041847"
+  },
+  "humanoid": {
+    "n": "Humanoid",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ea/VIT_Humanoid_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260721164732"
   },
   "hungrypanda": {
     "n": "HungryPanda",
@@ -1191,13 +1259,13 @@
     "n": "Hydra",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/03/MRS_Hydra_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230529182724"
   },
+  "hylissang": {
+    "n": "Hylissang",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/VIT_Hylissang_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250125185536"
+  },
   "hype-byeon-jeong-hyeon": {
     "n": "Hype",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b8/TH_Hype_2026_Split_3.png/revision/latest/scale-to-width-down/160?cb=20260831162932"
-  },
-  "ibo": {
-    "n": "iBo",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b2/USE_iBo_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220201190247"
   },
   "icarus-rawin-amornmethakul": {
     "n": "Icarus",
@@ -1255,6 +1323,10 @@
     "n": "ivaD",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0c/ST_IvaD_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260912192111"
   },
+  "iyy": {
+    "n": "iyy",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/85/FPX_iyy_NEST_2024.png/revision/latest/scale-to-width-down/160?cb=20241203134329"
+  },
   "izaenk": {
     "n": "Izaenk",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ad/UNP_Izaenk_2021_Closing.png/revision/latest/scale-to-width-down/160?cb=20210520013150"
@@ -1287,6 +1359,10 @@
     "n": "Jeskla",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/09/XLUK_Jeskla_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190714174326"
   },
+  "jeyrus": {
+    "n": "Jeyrus",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/41/RY_Jeyrus_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200307050318"
+  },
   "jezu": {
     "n": "Jezu",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c3/SK_Jezu_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220616144512"
@@ -1309,7 +1385,7 @@
   },
   "jiwoo": {
     "n": "Jiwoo",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d5/NS.A_Jiwoo_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230201162946"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d4/NS.EA_Jiwoo_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230614024623"
   },
   "jnx": {
     "n": "JNX",
@@ -1318,10 +1394,6 @@
   "jojopyun": {
     "n": "Jojopyun",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/MKOI_Jojopyun_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260117101834"
-  },
-  "jokaa": {
-    "n": "jokaa",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3d/ZEST_jokaa_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230227204332"
   },
   "jopa": {
     "n": "Jopa",
@@ -1391,13 +1463,13 @@
     "n": "Karis",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/ba/GEN_Karis_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210211034927"
   },
-  "kaseko": {
-    "n": "Kaseko",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0d/IGY_Kaseko_2019_Split_2.jpg/revision/latest/scale-to-width-down/141?cb=20190916170211"
-  },
   "kasing": {
     "n": "Kasing",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/ce/XL_kaSing_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190702100147"
+  },
+  "kati": {
+    "n": "Kati",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/dc/GAM_Kati_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210614091054"
   },
   "kaze-lucas-fe": {
     "n": "Kaze",
@@ -1406,10 +1478,6 @@
   "ke": {
     "n": "Ke",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/CRIS_Ke_2022.png/revision/latest/scale-to-width-down/160?cb=20230203130213"
-  },
-  "keduii": {
-    "n": "Keduii",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1a/SKP_Keduii_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230121145259"
   },
   "kehvo": {
     "n": "kehvo",
@@ -1459,6 +1527,10 @@
     "n": "Kingen",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b1/NS_Kingen_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124035654"
   },
+  "kingpo54": {
+    "n": "kingpo54",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/90/FAK_kingpo54_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261130143309"
+  },
   "kino": {
     "n": "Kino",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7d/BYG_Kino_2021_Split_2_%282%29.png/revision/latest/scale-to-width-down/160?cb=20210708075550"
@@ -1471,13 +1543,13 @@
     "n": "Kireas",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/73/SUP_Kireas_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210401144007"
   },
-  "kisno": {
-    "n": "Kisno",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fa/SN_Kisno_2023.jpg/revision/latest/scale-to-width-down/160?cb=20231119172526"
-  },
   "kkkkkkkkk": {
     "n": "kkkkkkkkk",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/FL_kkkkkkkkk_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260126162847"
+  },
+  "kkt": {
+    "n": "KKT",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/49/AAa_Karimkt_2019_Split_1.png/revision/latest/scale-to-width-down/154?cb=20190122163709"
   },
   "knight-zhuo-ding": {
     "n": "Knight",
@@ -1487,17 +1559,21 @@
     "n": "Kocourek",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/df/Kocourek.jpg/revision/latest/scale-to-width-down/160?cb=20190517085430"
   },
-  "kofte": {
-    "n": "Kofte",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/30/Z10_Kofte_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240116100556"
-  },
   "kog": {
     "n": "Kog",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f6/NERD_Kog_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260723014219"
   },
+  "kojima": {
+    "n": "Kojima",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ac/RED_Kojima_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20251029201505"
+  },
   "koldo": {
     "n": "Koldo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fd/X6_Koldo_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190530220541"
+  },
+  "kongyue": {
+    "n": "Kongyue",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/48/PSG_Kongyue_2020_WC.png/revision/latest/scale-to-width-down/160?cb=20200926223525"
   },
   "konseki": {
     "n": "konseki",
@@ -1523,13 +1599,13 @@
     "n": "Kreative",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2b/BC_Kreative_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210118184828"
   },
+  "krimson-karl-justin-guevarra": {
+    "n": "Krimson",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/IE_Krimson_LCP_WC_2025.png/revision/latest/scale-to-width-down/160?cb=20250827135319"
+  },
   "kurahuto": {
     "n": "Kurahuto",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/20/DFMA_Kurahuto_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260522054459"
-  },
-  "kweezer": {
-    "n": "Kweezer",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d7/ZNT_Kweezer_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210627134552"
   },
   "kyeahoo": {
     "n": "kyeahoo",
@@ -1559,9 +1635,17 @@
     "n": "Legolas",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/47/SB_Legolas_2019.jpg/revision/latest/scale-to-width-down/160?cb=20191007165023"
   },
+  "legolas-enzo-fornari": {
+    "n": "Legolas (Enzo Fornari)",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ef/SBK_Legolas_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260225214811"
+  },
   "lehends": {
     "n": "Lehends",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/da/NS_Lehends_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124035701"
+  },
+  "lekcyc": {
+    "n": "Lekcyc",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/USE_Lekcyc_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230414163413"
   },
   "leleko": {
     "n": "Leleko",
@@ -1570,10 +1654,6 @@
   "lelouch-cristian-alexandrescu": {
     "n": "Lelouch",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/80/SVJ_Lelouch_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220120161432"
-  },
-  "leny": {
-    "n": "Leny",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/GL_Leny_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250530150823"
   },
   "lequ": {
     "n": "LeQu",
@@ -1595,9 +1675,21 @@
     "n": "Liangchen",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/13/UP_Liangchen_Demacia_Cup_2025.png/revision/latest/scale-to-width-down/160?cb=20251218163711"
   },
+  "licorice": {
+    "n": "Licorice",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/de/LYON_Licorice_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260927012652"
+  },
   "lider": {
     "n": "LIDER",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c0/Riddle_Llder.jpeg/revision/latest/scale-to-width-down/160?cb=20180907163357"
+  },
+  "light-wang-guang-yu": {
+    "n": "Light",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e9/WBG_Light_Worlds_2024.png/revision/latest/scale-to-width-down/160?cb=20241013063228"
+  },
+  "likeamaws": {
+    "n": "Likeamaws",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/41/HU_LikeAMaws_2021_Gateway.png/revision/latest/scale-to-width-down/160?cb=20210720022905"
   },
   "lilipp": {
     "n": "Lilipp",
@@ -1610,6 +1702,14 @@
   "linfeng": {
     "n": "Linfeng",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/94/2024_Linfeng_LPL_All-Star_2024.png/revision/latest/scale-to-width-down/160?cb=20241221130004"
+  },
+  "loki-lee-sang-min": {
+    "n": "Loki",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/da/HLE.C_Loki_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20221223171119"
+  },
+  "lonely-han-gyu-joon": {
+    "n": "Lonely",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/95/SB_Lonely_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200307042704"
   },
   "loopy": {
     "n": "Loopy",
@@ -1649,11 +1749,11 @@
   },
   "luon": {
     "n": "Luon",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/NS.A_HH_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230201163012"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cb/CHF_Luon_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250413085312"
   },
-  "lurox": {
-    "n": "Lurox",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f5/VITB_Lurox_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250530144423"
+  "luoyiyu": {
+    "n": "luoyiyu",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/WSCI_2026_luoyiyu.png/revision/latest/scale-to-width-down/160?cb=20260924113137"
   },
   "lyncas": {
     "n": "Lyncas",
@@ -1670,10 +1770,6 @@
   "macaquinho": {
     "n": "Macaquinho",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1c/KWK_Macaqui%C3%B1o_2022_Split_1.jpeg/revision/latest/scale-to-width-down/160?cb=20220317171404"
-  },
-  "madly": {
-    "n": "Madly",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/32/AUR_Madly_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20241007125509"
   },
   "mafro": {
     "n": "Mafro",
@@ -1703,13 +1799,17 @@
     "n": "Makishyy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c4/SW_Makishi_2021_Opening.png/revision/latest/scale-to-width-down/135?cb=20210225145851"
   },
-  "manaty": {
-    "n": "Manaty",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b6/SLY_Manaty_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20201117201834"
+  "malrang": {
+    "n": "Malrang",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/54/WNS_Malrang_2018_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250426111748"
   },
   "maple-huang-yi-tang": {
     "n": "Maple",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/GAB_Maple_2013_WCS.png/revision/latest/scale-to-width-down/160?cb=20250408165237"
+  },
+  "marbirius": {
+    "n": "Marbirius",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6c/MCON_Marbirius_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250603123417"
   },
   "marble": {
     "n": "Marble",
@@ -1719,10 +1819,6 @@
     "n": "Marcv1",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/RBT_Marcv1_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240816130603"
   },
-  "mark-ling-xu": {
-    "n": "Mark",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/33/SDG_Mark_2018_Summer.png/revision/latest/scale-to-width-down/160?cb=20180920172442"
-  },
   "markoon": {
     "n": "Markoon",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2c/XL_Markoon_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220616144810"
@@ -1730,10 +1826,6 @@
   "marlon-igor-tomczyk": {
     "n": "marlon",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2e/RS_marlon_2025_Split_2_2.png/revision/latest/scale-to-width-down/160?cb=20250529163646"
-  },
-  "martote": {
-    "n": "Martote",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a7/VCT_martote_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260324184018"
   },
   "massu": {
     "n": "Massu",
@@ -1747,6 +1839,14 @@
     "n": "Mataz",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/TK_Mataz_2023_Opening.png/revision/latest/scale-to-width-down/160?cb=20230126011923"
   },
+  "maxi": {
+    "n": "MAXI",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4f/RDL_Maxi_2020_Split_2.png/revision/latest/scale-to-width-down/160?cb=20200710131659"
+  },
+  "maxtor": {
+    "n": "MaxTor",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e6/DOC_MaxTor_2026.png/revision/latest/scale-to-width-down/160?cb=20260913184351"
+  },
   "mayr": {
     "n": "MayR",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/87/FL_MayR_2026_Split_3.png/revision/latest/scale-to-width-down/160?cb=20260723152638"
@@ -1755,29 +1855,13 @@
     "n": "Meiko",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a9/JK_Meiko_LPL_AS_2024.png/revision/latest/scale-to-width-down/160?cb=20250215192648"
   },
-  "mersa": {
-    "n": "Mersa",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0d/TH_Mersa_2023_Split_3.png/revision/latest/scale-to-width-down/160?cb=20231123140119"
-  },
   "meteor": {
     "n": "Meteor",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a8/VSG_Meteor_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180311201820"
   },
-  "midnight": {
-    "n": "Midnight",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8f/MRS_Midnight_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210823191550"
-  },
-  "mietek": {
-    "n": "Mietek",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2f/SGE_Mietek_2026_Winter.png/revision/latest/scale-to-width-down/160?cb=20260413004823"
-  },
   "mihai": {
     "n": "Mihai",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9b/ZTA_mihai_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240202171120"
-  },
-  "mihawk": {
-    "n": "Mihawk",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b0/NS.EA_MihawK_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124035646"
   },
   "mikyx": {
     "n": "Mikyx",
@@ -1815,10 +1899,6 @@
     "n": "MnM",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/HKA_MnM_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210208105338"
   },
-  "mobility": {
-    "n": "Mobility",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f0/DIG_Mobility_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260131091814"
-  },
   "moham": {
     "n": "Moham",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b6/WBG_Moham_2026_Split_3.png/revision/latest/scale-to-width-down/160?cb=20260802052741"
@@ -1834,6 +1914,10 @@
   "monki": {
     "n": "Monki",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1d/EDG_Monki_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230217145526"
+  },
+  "moopz-marc-jazztine-barrion": {
+    "n": "Moopz (Marc Jazztine Barrion)",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/05/IE_Moopz_LCP_WC_2025.png/revision/latest/scale-to-width-down/160?cb=20250827133315"
   },
   "morgan": {
     "n": "Morgan",
@@ -1875,10 +1959,6 @@
     "n": "NANINI",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/69/Nannini.jpg/revision/latest/scale-to-width-down/160?cb=20240523195624"
   },
-  "nappy-michael-robert": {
-    "n": "Nappy",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6f/JKG_Nappy_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260505032027"
-  },
   "natasha": {
     "n": "Natasha",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/03/Natasha_2024.png/revision/latest/scale-to-width-down/160?cb=20240429051130"
@@ -1911,13 +1991,17 @@
     "n": "Nevid",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/DK.C_Nevid_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260122151751"
   },
+  "nia-woo-jun-sung": {
+    "n": "Nia (Woo Jun-sung)",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6f/ITZ_Nia_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230617105624"
+  },
   "nia-zou-guang-lu": {
     "n": "Nia (Zou Guang-Lu)",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/62/TES.C_Nia_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250605164408"
   },
-  "nidhoggr": {
-    "n": "Nidhoggr",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/YDP_Nidhoggr_LNC_2025.png/revision/latest/scale-to-width-down/160?cb=20250819214656"
+  "nightmares": {
+    "n": "Nightmares",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b4/DK_Nightmares_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200115215505"
   },
   "niket": {
     "n": "Niket",
@@ -1927,10 +2011,6 @@
     "n": "Nille",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/71/VER_Nille_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230610172723"
   },
-  "ninjakiwi": {
-    "n": "NinjaKiwi",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9f/RNS_NinjaKiwi_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220702202404"
-  },
   "noah-oh-hyeon-taek": {
     "n": "Noah",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fb/Z10_Noah_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230216192013"
@@ -1939,9 +2019,17 @@
     "n": "Nobody",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/31/ZLT_Nobody_2023_Opening.png/revision/latest/scale-to-width-down/160?cb=20230107034811"
   },
+  "noisyb": {
+    "n": "NoisyB",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/VDL_NoisyB_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20211231014240"
+  },
   "notdefused": {
     "n": "notdefused",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/58/BOC_Defu_2023_Opening.png/revision/latest/scale-to-width-down/114?cb=20230120070600"
+  },
+  "noz2k": {
+    "n": "Noz2k",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/87/Noz2k_2024.png/revision/latest/scale-to-width-down/160?cb=20260918205551"
   },
   "npc": {
     "n": "NPC",
@@ -1963,6 +2051,10 @@
     "n": "Obstinatus",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f7/UCAM_Obstinatus_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240816130627"
   },
+  "oddeye": {
+    "n": "OddEye",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/16/NS.EA_OddEye_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240617161139"
+  },
   "oddie": {
     "n": "Oddie",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fe/R7_Oddie_2024_Opening.png/revision/latest/scale-to-width-down/160?cb=20240115165654"
@@ -1977,11 +2069,15 @@
   },
   "oner": {
     "n": "Oner",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/73/T1_Oner_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210211041838"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/dc/T1_Oner_Worlds_2021.png/revision/latest/scale-to-width-down/160?cb=20211115031025"
   },
   "only35": {
     "n": "Only35",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8e/IW_Only35_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190801173003"
+  },
+  "orca-kuo-cheng-han": {
+    "n": "Orca",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/09/LIT_Orca_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20221102092018"
   },
   "oscarinin": {
     "n": "Oscarinin",
@@ -1990,10 +2086,6 @@
   "osman123": {
     "n": "Osman123",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/aa/BJK_osman123_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240119232943"
-  },
-  "ovo": {
-    "n": "OvO",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cd/RYL_0v0_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065558"
   },
   "pabu": {
     "n": "Pabu",
@@ -2011,9 +2103,9 @@
     "n": "Palette",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5f/FL_Palette_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210616195258"
   },
-  "pallet": {
-    "n": "Pallet",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/95/PM_Pallet_2022_Spring.png/revision/latest/scale-to-width-down/160?cb=20220427195228"
+  "pan-andres-bonilla": {
+    "n": "pan",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/36/TK_Pan_2022_Opening.png/revision/latest/scale-to-width-down/160?cb=20220120023544"
   },
   "panj": {
     "n": "Panj",
@@ -2034,10 +2126,6 @@
   "parus": {
     "n": "Parus",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/10/BJK_Parus_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220619005327"
-  },
-  "passzi": {
-    "n": "Passzi",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/af/LIL_Passzi_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240521134810"
   },
   "patch-han-seung-min": {
     "n": "Patch",
@@ -2067,10 +2155,6 @@
     "n": "PerfecT",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7e/KT.C_PerfecT_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230614023557"
   },
-  "perry-perry-norman": {
-    "n": "Perry",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4c/FEAR_Perry.jpg/revision/latest/scale-to-width-down/160?cb=20231124070020"
-  },
   "peter-jeong-yoon-su": {
     "n": "Peter",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/61/NS.C_Peter_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210606204025"
@@ -2082,6 +2166,10 @@
   "photic": {
     "n": "Photic",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/43/KOF_Photic_2018_Summer.png/revision/latest/scale-to-width-down/160?cb=20180919155046"
+  },
+  "photon": {
+    "n": "Photon",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/de/LSB.C_gyuvee_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210218140741"
   },
   "pillow-nutthanon-bumrungchawkasem": {
     "n": "Pillow",
@@ -2099,13 +2187,17 @@
     "n": "Pipibaat",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/MCon_Pipibaat_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240604114054"
   },
+  "piqueos": {
+    "n": "Piqueos",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8b/MOX_Piqueos_2021_Closing.png/revision/latest/scale-to-width-down/160?cb=20210520205639"
+  },
   "piwek": {
     "n": "Piwek",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/54/IZI_Piwek_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240126162227"
   },
   "pleata": {
     "n": "Pleata",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/98/DRX_Becca_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210211034705"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8c/NS.EA_Pleata_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124035650"
   },
   "poby": {
     "n": "Poby",
@@ -2127,10 +2219,6 @@
     "n": "Pout",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/89/SMB_Pout_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20220619010954"
   },
-  "powerofevil": {
-    "n": "PowerOfEvil",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c8/UOL-PowerOfEvil-2015Summer.jpg/revision/latest/scale-to-width-down/160?cb=20170802162547"
-  },
   "ppgod": {
     "n": "ppgod",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/FPB_ppgod_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190226165828"
@@ -2142,6 +2230,10 @@
   "pretender": {
     "n": "Pretender",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1f/FAK_Pretender_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240121100938"
+  },
+  "prime-olivier-payet": {
+    "n": "Prime",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f2/SPY.V_Prime_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190130013041"
   },
   "prodelta": {
     "n": "ProDelta",
@@ -2187,21 +2279,21 @@
     "n": "Rabelo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/27/RED_Rabelo_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260327040539"
   },
-  "ragner": {
-    "n": "Ragner",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2f/SUP_Ragner_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210401144013"
-  },
   "rahel": {
     "n": "Rahel",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/SK_Rahel_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250125185558"
   },
-  "raining-matus-mazur": {
-    "n": "raining",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/ESB_raining_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260123182128"
-  },
   "rames": {
     "n": "RAMES",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/66/GS_Rames_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210401142907"
+  },
+  "random": {
+    "n": "Random",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/77/S2V_Random_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210823191607"
+  },
+  "randy": {
+    "n": "Randy",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d8/SPI_Randy_VI_2026.png/revision/latest/scale-to-width-down/149?cb=20260611201332"
   },
   "raptor-jeon-eo-jin": {
     "n": "Raptor",
@@ -2210,6 +2302,10 @@
   "raxxo": {
     "n": "Raxxo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4c/REC_Raxxo_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190614231249"
+  },
+  "rayfarky": {
+    "n": "RayFarky",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bd/V3_RayFarky_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190124171326"
   },
   "razer-koji-kuwajima": {
     "n": "Razer",
@@ -2223,10 +2319,6 @@
     "n": "re0",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9d/OMG.A_re0_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250622130938"
   },
-  "reaver-giannis-dimitrelis": {
-    "n": "REAVER",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cb/Reaver.png/revision/latest/scale-to-width-down/160?cb=20250405130947"
-  },
   "redbert": {
     "n": "RedBert",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9a/ONE_RedBert_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180309024041"
@@ -2234,6 +2326,14 @@
   "reeker": {
     "n": "Reeker",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c6/SKP_Reeker_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200503142639"
+  },
+  "relative": {
+    "n": "Relative",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/64/EWI_Relative_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261115150349"
+  },
+  "renard": {
+    "n": "Renard",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4d/IG_Renard_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260327160922"
   },
   "renye": {
     "n": "RenYe",
@@ -2251,10 +2351,6 @@
     "n": "Rest",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/85/JT_Rest_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210704133939"
   },
-  "revanche": {
-    "n": "Revanche",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/91/Revanche_0.jpg/revision/latest/scale-to-width-down/160?cb=20170802110503"
-  },
   "rhilech": {
     "n": "Rhilech",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/39/Rhilech.jpg/revision/latest/scale-to-width-down/160?cb=20221215170815"
@@ -2271,6 +2367,10 @@
     "n": "riftdog",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cc/Riftdog.jpg/revision/latest/scale-to-width-down/160?cb=20250519092047"
   },
+  "rikk": {
+    "n": "Rikk",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/de/SCBC_Rikk_VCS_26_Finals.png/revision/latest/scale-to-width-down/160?cb=20260914022222"
+  },
   "roamer": {
     "n": "Roamer",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/TL_Roamer_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240926115814"
@@ -2278,6 +2378,14 @@
   "robo": {
     "n": "Robo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/VK_Robo_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200129164710"
+  },
+  "rockboom": {
+    "n": "ROCKBOOM",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b2/SCC_ROCKBOOM_2023.jpg/revision/latest/scale-to-width-down/160?cb=20230110232417"
+  },
+  "rokecs": {
+    "n": "Rokecs",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/72/PLS_Rokecs_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260324052836"
   },
   "ronaldo": {
     "n": "Ronaldo",
@@ -2291,9 +2399,17 @@
     "n": "Rosa",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/69/RRK_Rosa_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260411050604"
   },
+  "rosielove": {
+    "n": "Rosielove",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/9e/UPA_Rosielove_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065641"
+  },
   "route": {
     "n": "Route",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/37/GAL_Route_2018_Split_2.png/revision/latest/scale-to-width-down/160?cb=20180811181006"
+  },
+  "royalkanin": {
+    "n": "RoyalKanin",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/32/ROSS_RoyalKanin_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250216164023"
   },
   "ruep": {
     "n": "Ruep",
@@ -2315,6 +2431,10 @@
     "n": "RYue",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a6/Team_Deer_RYue_2021.png/revision/latest/scale-to-width-down/160?cb=20230114100904"
   },
+  "ryuk-david-hormann": {
+    "n": "Ryuk (David Hörmann)",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/47/TOG_Ryuk_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261115150912"
+  },
   "ryuk-vo-hoang-le-khang": {
     "n": "Ryuk (Võ Hoàng Lê Khang)",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/32/SCBC_Ryuk_VCS_2026_Summer.png/revision/latest/scale-to-width-down/160?cb=20260610150822"
@@ -2326,6 +2446,10 @@
   "saber-song-dai-lin": {
     "n": "Saber",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/UPA_Saber_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065643"
+  },
+  "saint-kang-sung-in": {
+    "n": "Saint",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7b/LYON_Saint_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124041831"
   },
   "sainz": {
     "n": "Sainz",
@@ -2359,9 +2483,9 @@
     "n": "Santa",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c1/RA%27AD_Santa_2024_Split_1.jpg/revision/latest/scale-to-width-down/160?cb=20240209191348"
   },
-  "satorius": {
-    "n": "Satorius",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7d/Millenium_Satorius_2018.png/revision/latest/scale-to-width-down/160?cb=20180423122837"
+  "sasi-yan-rui": {
+    "n": "sasi",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7b/LGD_sasi_NEST_2024.png/revision/latest/scale-to-width-down/160?cb=20241204085639"
   },
   "savero": {
     "n": "Savero",
@@ -2371,9 +2495,17 @@
     "n": "scamber",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a3/VRX.A_Scamber_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210318141556"
   },
+  "scary-artur-queiroz": {
+    "n": "SCARY",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3f/FLA.A_scary_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210318020459"
+  },
   "scaryjerry": {
     "n": "ScaryJerry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a6/DSTL_ScaryJerry_AC_2024.png/revision/latest/scale-to-width-down/160?cb=20240916213556"
+  },
+  "scorth": {
+    "n": "Scorth",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/94/NSR_Scorth_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230704171734"
   },
   "scout": {
     "n": "Scout",
@@ -2391,6 +2523,10 @@
     "n": "Seal",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cd/WIZ_Seal_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220126000809"
   },
+  "seaz": {
+    "n": "seaz",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/78/USE_seaz_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250726153155"
+  },
   "selenex": {
     "n": "selenex",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/31/XOL_Selenex_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240202212308"
@@ -2399,6 +2535,10 @@
     "n": "Send0o",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/51/XLUK_Send0o_2019_Split_2.png/revision/latest/scale-to-width-down/160?cb=20190714174328"
   },
+  "seneca": {
+    "n": "Seneca",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/51/RBT_Seneca_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240202160655"
+  },
   "septico1": {
     "n": "Septico1",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c2/SPK_Septico1_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240313173049"
@@ -2406,6 +2546,10 @@
   "serin": {
     "n": "Serin",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/48/IW_Serin_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200129142859"
+  },
+  "sero": {
+    "n": "Sero",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/39/KT.C_Sero_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260124034508"
   },
   "setab": {
     "n": "SeTab",
@@ -2419,6 +2563,10 @@
     "n": "Shadow",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/RBT_Shadow_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180117184837"
   },
+  "shanji": {
+    "n": "shanji",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1c/LEG_shanji_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190313152040"
+  },
   "shanks": {
     "n": "Shanks",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f2/WE.A_Shanks_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200229210001"
@@ -2427,6 +2575,10 @@
     "n": "Shaoye",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/74/YM_Shaoye_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210611194546"
   },
+  "sharvel": {
+    "n": "Sharvel",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ea/DK.C_Sharvel_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260122151753"
+  },
   "sheer": {
     "n": "sheer",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/11/JDG_sheer_Demacia_Cup_2023.png/revision/latest/scale-to-width-down/160?cb=20231223164728"
@@ -2434,6 +2586,10 @@
   "sheiden": {
     "n": "Sheiden",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3d/EGC_Sheiden_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230127160956"
+  },
+  "shelfmade": {
+    "n": "Shelfmade",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2b/G2N_Shelfmade_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261115144047"
   },
   "sheo": {
     "n": "Sheo",
@@ -2450,10 +2606,6 @@
   "shiku": {
     "n": "Shiku",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e1/Shiku.png/revision/latest/scale-to-width-down/160?cb=20240204014131"
-  },
-  "shimmer-kaan-tomak": {
-    "n": "Shimmer",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5b/Shimmer.PNG/revision/latest/scale-to-width-down/160?cb=20260212034248"
   },
   "shinn": {
     "n": "Shinn",
@@ -2487,6 +2639,10 @@
     "n": "Shu Hari",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fe/XTEN_Shu_Hari_2020_Closing.png/revision/latest/scale-to-width-down/160?cb=20200816175608"
   },
+  "shunn": {
+    "n": "Shunn",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bf/CFO_Shunn_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220317052606"
+  },
   "shy-carry": {
     "n": "Shy Carry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/19/LUA_Shy_Carry_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250905145955"
@@ -2498,6 +2654,10 @@
   "sinatra": {
     "n": "Sinatra",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a0/RDG_Sinatra_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20251221223306"
+  },
+  "sinmivak": {
+    "n": "Sinmivak",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b1/UCAM_Sinmivak_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250121124113"
   },
   "siuloong": {
     "n": "SiuLoong",
@@ -2522,14 +2682,6 @@
   "skream": {
     "n": "Skream",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a9/VSlash_GnG_Skream_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260210195831"
-  },
-  "skyk": {
-    "n": "SkyK",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/MVKA_SkyK_VCS_2025_Summer.png/revision/latest/scale-to-width-down/160?cb=20250525184511"
-  },
-  "skyy": {
-    "n": "Skyy",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a6/SDM_Skyy_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260923115118"
   },
   "slowq": {
     "n": "SlowQ",
@@ -2558,10 +2710,6 @@
   "sniper": {
     "n": "Sniper",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/da/100T_Sniper_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250810164515"
-  },
-  "snowrabbit": {
-    "n": "SnowRabbit",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a4/SnowRabbit_L_Guide_Gaming_LJL_Spring_2026.png/revision/latest/scale-to-width-down/160?cb=20260508150855"
   },
   "soboro": {
     "n": "Soboro",
@@ -2611,10 +2759,6 @@
     "n": "Srtty",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/92/Srtty.PNG/revision/latest/scale-to-width-down/160?cb=20240617174200"
   },
-  "starhide": {
-    "n": "Starhide",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f4/Starhide.png/revision/latest/scale-to-width-down/160?cb=20240523200211"
-  },
   "starry": {
     "n": "Starry",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8d/OMG_Starry_Demacia_Cup_2024.png/revision/latest/scale-to-width-down/160?cb=20241217164645"
@@ -2655,9 +2799,17 @@
     "n": "Strensh",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/69/WAP_Strensh_2023_Closing.png/revision/latest/scale-to-width-down/160?cb=20230827054831"
   },
+  "summit": {
+    "n": "Summit",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5b/TL_Summit_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230127171814"
+  },
   "supa": {
     "n": "Supa",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e9/MRS_Supa_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230529182731"
+  },
+  "sw3ry": {
+    "n": "Sw3ry",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/RBLS_Sw3ry_2024_Split_3.png/revision/latest/scale-to-width-down/160?cb=20241117111218"
   },
   "sweeho": {
     "n": "Sweeho",
@@ -2703,6 +2855,10 @@
     "n": "Taxvig",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4f/KAOS_Taxvig_2025_Split_1.png/revision/latest/scale-to-width-down/160?cb=20250404170256"
   },
+  "tazaku": {
+    "n": "Tazaku",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/57/VfB_eSports_Tazaku_2025_PRM.png/revision/latest/scale-to-width-down/160?cb=20250626231934"
+  },
   "teddy": {
     "n": "Teddy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d1/T1_Teddy_Worlds_2021.png/revision/latest/scale-to-width-down/160?cb=20211115031543"
@@ -2710,10 +2866,6 @@
   "tempester": {
     "n": "Tempester",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f2/HLE.C_Tempester_2025_Split_1_2.png/revision/latest/scale-to-width-down/160?cb=20250228175741"
-  },
-  "tent-tento-yamazaki": {
-    "n": "TenT",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/30/CAG_TenT_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20260131090029"
   },
   "th3antonio": {
     "n": "Th3Antonio",
@@ -2759,13 +2911,13 @@
     "n": "TinjaNurtles",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/ed/LPS_TinjaNurtles_2024_Split_2.jpg/revision/latest/scale-to-width-down/160?cb=20240529081702"
   },
+  "tinowns": {
+    "n": "tinowns",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7d/PNG_tinowns_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210318195859"
+  },
   "titan": {
     "n": "TitaN",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/37/KBM_TitaN_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180308015847"
-  },
-  "toasty": {
-    "n": "Toasty",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6e/G2N_Toasty_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20261115144044"
   },
   "tochas": {
     "n": "Tochas",
@@ -2775,9 +2927,9 @@
     "n": "Today",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c9/RAP_Today_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065550"
   },
-  "tol2": {
-    "n": "tol2",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/1/1a/UWS_tol2_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260411140217"
+  "toland": {
+    "n": "TolanD",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/0e/T1.C_TolanD_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20221201151926"
   },
   "tomio": {
     "n": "Tomio",
@@ -2791,6 +2943,10 @@
     "n": "TopLop",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/30/CA_TopLop_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180428181217"
   },
+  "toye-park-dong-hyun": {
+    "n": "Toye",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fd/GEN.GA_Toye_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240306144001"
+  },
   "tracyn": {
     "n": "Tracyn",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a8/IHG_Tracyn_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20221030070108"
@@ -2799,13 +2955,13 @@
     "n": "Trymbi",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fc/PRD_trymbi_2019_Split_1.png/revision/latest/scale-to-width-down/160?cb=20190122001643"
   },
-  "tsiper": {
-    "n": "Tsiper",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/Tsiperakos.jpg/revision/latest/scale-to-width-down/160?cb=20200524155717"
-  },
   "tutsz": {
     "n": "Tutsz",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/88/KBM_Tutsz_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200129170740"
+  },
+  "twight": {
+    "n": "Twight",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/21/SMP_Zubac_2022_Split_2.png/revision/latest/scale-to-width-down/160?cb=20221030120330"
   },
   "twiizt": {
     "n": "Twiizt",
@@ -2831,17 +2987,9 @@
     "n": "Uniboy",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/ff/MAD_Uniboy_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180121202506"
   },
-  "unkn0wn": {
-    "n": "Unkn0wn",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/67/GTZ_Unkn0wn5_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250405144656"
-  },
   "upset": {
     "n": "Upset",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c2/S04_Upset_2017_Spring.png/revision/latest/scale-to-width-down/160?cb=20170802113517"
-  },
-  "ux": {
-    "n": "Ux",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/d9/UBK_Uxie_2023_Opening.png/revision/latest/scale-to-width-down/114?cb=20230120081148"
   },
   "uzent": {
     "n": "uZent",
@@ -2871,9 +3019,9 @@
     "n": "Venour",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/USE_Venour_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230121145504"
   },
-  "vertigo": {
-    "n": "Vertigo",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/fa/VITB_Vertigo_2025_Split_2.png/revision/latest/scale-to-width-down/160?cb=20250530144355"
+  "ventair": {
+    "n": "Ventair",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2e/SKP_Ventair_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200503142647"
   },
   "vespa": {
     "n": "Vespa",
@@ -2882,10 +3030,6 @@
   "vetheo": {
     "n": "Vetheo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/cb/LDLC_Vetheo_2020_Split_1.png/revision/latest/scale-to-width-down/160?cb=20200118115621"
-  },
-  "viciun": {
-    "n": "Viciun",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/28/FG_Viciun_LHE_Opening_2020.png/revision/latest/scale-to-width-down/160?cb=20200122025337"
   },
   "vicla": {
     "n": "VicLa",
@@ -2967,9 +3111,9 @@
     "n": "Way",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/4b/TH_Way_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260404150317"
   },
-  "wayward": {
-    "n": "Wayward",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3b/HG_Wayward_Legend_Cup_Season_3.png/revision/latest/scale-to-width-down/160?cb=20250425182549"
+  "wayne-hwang-seo-hyeon": {
+    "n": "Wayne",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/aa/TTY_WAYNE_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065632"
   },
   "wei-yan-yang-wei": {
     "n": "Wei",
@@ -3015,6 +3159,14 @@
     "n": "winter",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2d/OG.A_Winter_2018_Spring.png/revision/latest/scale-to-width-down/160?cb=20180118235110"
   },
+  "wiz": {
+    "n": "Wiz",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f3/UND_Wiz_2021_Opening.jpeg/revision/latest/scale-to-width-down/160?cb=20210311114832"
+  },
+  "wizer": {
+    "n": "Wizer",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/a8/VKS_Wizer_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260327042323"
+  },
   "woldjo": {
     "n": "Woldjo",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/2/2b/Woldjo_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240610211337"
@@ -3030,10 +3182,6 @@
   "wunder": {
     "n": "Wunder",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e4/TH_Wunder_2024_Split_1.png/revision/latest/scale-to-width-down/160?cb=20240112205948"
-  },
-  "xagog": {
-    "n": "Xagog",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/6/6f/Xagog.jpg/revision/latest/scale-to-width-down/160?cb=20231231180301"
   },
   "xeanny": {
     "n": "Xeanny",
@@ -3051,6 +3199,10 @@
     "n": "Xiaohu",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/81/WBG_Xiaohu_Worlds_2024.png/revision/latest/scale-to-width-down/160?cb=20241013063227"
   },
+  "xiaohuangren": {
+    "n": "xiaohuangren",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/9/90/TTY_xiaohuangren_2024_Placements.png/revision/latest/scale-to-width-down/160?cb=20240202065633"
+  },
   "xiaoshen": {
     "n": "xiaoshen",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/53/WBGY_XiaoShen.png/revision/latest/scale-to-width-down/160?cb=20260901014438"
@@ -3067,13 +3219,13 @@
     "n": "Xiaoxu",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/34/RYL_Xiaoxu_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220209225131"
   },
-  "xiye": {
-    "n": "xiye",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b7/OP_Xiye_Legend_Cup_Season_3.png/revision/latest/scale-to-width-down/160?cb=20250425182532"
-  },
   "xns": {
     "n": "XnS",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/ae/Xns_Enemi3s.png/revision/latest/scale-to-width-down/160?cb=20230703161140"
+  },
+  "xqw": {
+    "n": "xqw",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/7f/WE.A_xqw_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220209225243"
   },
   "xu-wei": {
     "n": "Xu Wei",
@@ -3086,6 +3238,10 @@
   "xyno": {
     "n": "xyno",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/a/aa/Xyno_2024.png/revision/latest/scale-to-width-down/160?cb=20240327020259"
+  },
+  "yakkey": {
+    "n": "Yakkey",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/eb/PAR_Yakkey_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230528083849"
   },
   "yalwaysme": {
     "n": "Yalwaysme",
@@ -3111,6 +3267,10 @@
     "n": "Ycx",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/72/YN_Ycx_2023_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230202130259"
   },
+  "yellowyoshi": {
+    "n": "YellowYoshi",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/0/09/SHG_YellowYoshi_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250719150118"
+  },
   "yeon-sean-sung": {
     "n": "Yeon",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/5/5d/TL.A_Yeon_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20220216154044"
@@ -3122,6 +3282,10 @@
   "yoft": {
     "n": "yOFT",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/44/EZ_yOFT_2021_Country_Finals.png/revision/latest/scale-to-width-down/160?cb=20211020211839"
+  },
+  "yohan": {
+    "n": "Yohan",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/SHG_Yohan_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250814133743"
   },
   "young-young-choi": {
     "n": "Young",
@@ -3139,9 +3303,17 @@
     "n": "Yue",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c4/VTX_4ever_2023_Split_2.png/revision/latest/scale-to-width-down/147?cb=20230628174800"
   },
+  "yukino": {
+    "n": "Yukino",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/39/KCB_Yukino_2026_Split_1.png/revision/latest/scale-to-width-down/160?cb=20260117100543"
+  },
   "yupps": {
     "n": "Yupps",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e9/VRX.A_Yupps_2021_Split_1.png/revision/latest/scale-to-width-down/160?cb=20210318141659"
+  },
+  "yuri-cha-hee-min": {
+    "n": "Yuri",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/c/c3/RNS_Yuri_2021_Split_2.png/revision/latest/scale-to-width-down/160?cb=20210602121239"
   },
   "yuu": {
     "n": "Yuu",
@@ -3171,13 +3343,17 @@
     "n": "Zelt",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/8/8a/Zelt_Infinity_2017.jpg/revision/latest/scale-to-width-down/160?cb=20171228000412"
   },
+  "zephyr-hwang-hyeok-su": {
+    "n": "Zephyr",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/e/e0/DRX.C_Zephyr_2024_Split_2.png/revision/latest/scale-to-width-down/160?cb=20240618151447"
+  },
   "zero0o": {
     "n": "Zero0o",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/76/Zer0.jpg/revision/latest/scale-to-width-down/160?cb=20201022215107"
   },
   "zest-kim-dong-min": {
     "n": "Zest",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/3/3b/GEN.C_Zest_2022_Split_1.png/revision/latest/scale-to-width-down/137?cb=20221208160423"
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/4/47/LOS_Zest_2026_Split_2.png/revision/latest/scale-to-width-down/160?cb=20260729213929"
   },
   "zeus": {
     "n": "Zeus",
@@ -3203,13 +3379,13 @@
     "n": "Zika",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/77/SDX_zaza_2020_Split_3.png/revision/latest/scale-to-width-down/160?cb=20201229103010"
   },
-  "zilax": {
-    "n": "Zilax",
-    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/7/79/Zilax_2023.png/revision/latest/scale-to-width-down/160?cb=20230804173808"
-  },
   "ziye": {
     "n": "ZiYe",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/b3/WBG.Y_ZiYe_2025_Split_3.png/revision/latest/scale-to-width-down/160?cb=20250726032050"
+  },
+  "zkai": {
+    "n": "Zkai",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/f/f1/CST_Likai_2022_Split_1.png/revision/latest/scale-to-width-down/160?cb=20230330160907"
   },
   "zorenous": {
     "n": "zorenous",
@@ -3234,5 +3410,9 @@
   "zynts": {
     "n": "zynts",
     "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/b/bc/RED_zynts.png/revision/latest/scale-to-width-down/160?cb=20240410171717"
+  },
+  "zzk-kwon-hee-won": {
+    "n": "Zzk",
+    "i": "https://static.wikia.nocookie.net/lolesports_gamepedia_en/images/d/de/ITZ_Zzk_2023_Split_2.png/revision/latest/scale-to-width-down/160?cb=20230617105428"
   }
 }

@@ -1390,5 +1390,149 @@
       "lec",
       "damwon"
     ]
+  },
+  "2027-01-30": {
+    "cols": [
+      "support",
+      "champ",
+      "lck"
+    ],
+    "rows": [
+      "lcs",
+      "c9",
+      "edg"
+    ]
+  },
+  "2027-01-31": {
+    "cols": [
+      "drx",
+      "worlds",
+      "lpl"
+    ],
+    "rows": [
+      "kt",
+      "t1",
+      "jungle"
+    ]
+  },
+  "2027-02-01": {
+    "cols": [
+      "geng",
+      "t1",
+      "lpl"
+    ],
+    "rows": [
+      "msi",
+      "top",
+      "drx"
+    ]
+  },
+  "2027-02-02": {
+    "cols": [
+      "lec",
+      "jungle",
+      "adc"
+    ],
+    "rows": [
+      "drx",
+      "champ",
+      "korean"
+    ]
+  },
+  "2027-02-03": {
+    "cols": [
+      "tsm",
+      "top",
+      "jungle"
+    ],
+    "rows": [
+      "lck",
+      "champ",
+      "european"
+    ]
+  },
+  "2027-02-04": {
+    "cols": [
+      "t1",
+      "edg",
+      "msi"
+    ],
+    "rows": [
+      "worlds",
+      "top",
+      "adc"
+    ]
+  },
+  "2027-02-05": {
+    "cols": [
+      "lpl",
+      "tl",
+      "geng"
+    ],
+    "rows": [
+      "champ",
+      "adc",
+      "worlds"
+    ]
+  },
+  "2027-02-06": {
+    "cols": [
+      "worlds",
+      "champ",
+      "mid"
+    ],
+    "rows": [
+      "lcs",
+      "kt",
+      "edg"
+    ]
+  },
+  "2027-02-07": {
+    "cols": [
+      "top",
+      "mid",
+      "korean"
+    ],
+    "rows": [
+      "lpl",
+      "g2",
+      "tsm"
+    ]
+  },
+  "2027-02-08": {
+    "cols": [
+      "champ",
+      "worlds",
+      "adc"
+    ],
+    "rows": [
+      "lck",
+      "kt",
+      "lcs"
+    ]
+  },
+  "2027-02-09": {
+    "cols": [
+      "korean",
+      "support",
+      "worlds"
+    ],
+    "rows": [
+      "edg",
+      "lec",
+      "lcs"
+    ]
+  },
+  "2027-02-10": {
+    "cols": [
+      "c9",
+      "t1",
+      "champ"
+    ],
+    "rows": [
+      "lec",
+      "adc",
+      "jungle"
+    ]
   }
 }
