@@ -2813,50 +2813,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Taiwan",
-        "es": "Son de Taiwán",
-        "en": "Are from Taiwan",
+        "id": "country:Spain",
+        "es": "Son de España",
+        "en": "Are from Spain",
         "players": [
-          "woody",
-          "kino",
-          "hongq",
-          "uniboy"
+          "send0o",
+          "razork",
+          "myrwn",
+          "thayger"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Vivo Keyd Stars:2025",
-        "es": "Jugaron en Vivo Keyd Stars en 2025",
-        "en": "Played for Vivo Keyd Stars in 2025",
+        "id": "teamyear:BNK FEARX:2025",
+        "es": "Jugaron en BNK FEARX en 2025",
+        "en": "Played for BNK FEARX in 2025",
         "players": [
-          "disamis",
-          "morttheus",
-          "mireu",
-          "boal"
+          "diable",
+          "clear-song-hyeon-min",
+          "raptor-jeon-eo-jin",
+          "kellin"
         ]
       },
       {
         "level": 3,
-        "id": "title:LPL",
-        "es": "Campeones de la LPL",
-        "en": "LPL champions",
+        "id": "msi",
+        "es": "Campeones del MSI",
+        "en": "MSI champions",
         "players": [
-          "ale",
-          "photic",
-          "peyz",
-          "assum"
+          "duro",
+          "faker",
+          "kanavi",
+          "missing"
         ]
       },
       {
         "level": 4,
-        "id": "initial:R",
-        "es": "Su apodo empieza por R",
-        "en": "Nickname starts with R",
+        "id": "initial:X",
+        "es": "Su apodo empieza por X",
+        "en": "Nickname starts with X",
         "players": [
-          "rest",
-          "rhilech",
-          "raptor-jeon-eo-jin",
-          "re0"
+          "xiaoxia",
+          "xiaohu",
+          "xin-ye-shang-hsin",
+          "xiaoxiang-liao-yi-xiang"
         ]
       }
     ]
@@ -2866,50 +2866,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Taiwan",
-        "es": "Son de Taiwán",
-        "en": "Are from Taiwan",
+        "id": "country:Japan",
+        "es": "Son de Japón",
+        "en": "Are from Japan",
         "players": [
-          "rest",
-          "husha",
-          "doggo",
-          "junjia"
+          "momo-sora-tobita",
+          "marble",
+          "kakkun",
+          "washidai"
         ]
       },
       {
         "level": 2,
-        "id": "league:CBLOL",
-        "es": "Han jugado en la CBLOL",
-        "en": "Have played in the CBLOL",
+        "id": "teamyear:Weibo Gaming:2026",
+        "es": "Jugaron en Weibo Gaming en 2026",
+        "en": "Played for Weibo Gaming in 2026",
         "players": [
-          "kaze-lucas-fe",
-          "momochi",
-          "enga",
-          "rabelo"
+          "jwei",
+          "jiejie",
+          "elk",
+          "moham"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCK",
-        "es": "Campeones de la LCK",
-        "en": "LCK champions",
+        "id": "title:LEC",
+        "es": "Campeones de la LEC",
+        "en": "LEC champions",
         "players": [
-          "chovy",
-          "roamer",
-          "perfect-lee-seung-min",
-          "siwoo"
+          "vladi",
+          "hylissang",
+          "malrang",
+          "mikyx"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:JD Gaming:LNG Esports",
-        "es": "Pasaron por JD Gaming y por LNG Esports",
-        "en": "Played for both JD Gaming and LNG Esports",
+        "id": "twoteams:KaBuM! Esports:paiN Gaming",
+        "es": "Pasaron por KaBuM! Esports y por paiN Gaming",
+        "en": "Played for both KaBuM! Esports and paiN Gaming",
         "players": [
-          "ale",
-          "sheer",
-          "zhuo",
-          "scout"
+          "prodelta",
+          "ceos",
+          "tinowns",
+          "wizer"
         ]
       }
     ]
@@ -2919,50 +2919,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Dignitas",
-        "es": "Juegan en Dignitas",
-        "en": "Play for Dignitas",
+        "id": "country:Sweden",
+        "es": "Son de Suecia",
+        "en": "Are from Sweden",
         "players": [
-          "palafox",
-          "fbi",
-          "denathor",
-          "dardoch"
+          "yike",
+          "kryze",
+          "larssen",
+          "jeskla"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:T1:2025",
-        "es": "Jugaron en T1 en 2025",
-        "en": "Played for T1 in 2025",
+        "id": "teamyear:FlyQuest:2026",
+        "es": "Jugaron en FlyQuest en 2026",
+        "en": "Played for FlyQuest in 2026",
         "players": [
-          "gumayusi",
-          "faker",
-          "keria",
-          "doran-choi-hyeon-jun"
+          "gryffinn",
+          "massu",
+          "quad",
+          "cryogen"
         ]
       },
       {
         "level": 3,
-        "id": "title:CBLOL",
-        "es": "Campeones de la CBLOL",
-        "en": "CBLOL champions",
+        "id": "title:VCS",
+        "es": "Campeones de la VCS",
+        "en": "VCS champions",
         "players": [
-          "guigo",
-          "mireu",
-          "scamber",
-          "tutsz"
+          "siuloong",
+          "chika",
+          "artemis-tran-quoc-hung",
+          "kiaya"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Bilibili Gaming:iG",
-        "es": "Pasaron por Bilibili Gaming y por iG",
-        "en": "Played for both Bilibili Gaming and iG",
+        "id": "initial:D",
+        "es": "Su apodo empieza por D",
+        "en": "Nickname starts with D",
         "players": [
-          "wei-yan-yang-wei",
-          "jwei",
-          "zika",
-          "xun"
+          "doinb",
+          "dudu-lee-dong-ju",
+          "deft",
+          "dooly"
         ]
       }
     ]
@@ -2972,50 +2972,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:FlyQuest",
-        "es": "Juegan en FlyQuest",
-        "en": "Play for FlyQuest",
+        "id": "team:Vitality",
+        "es": "Juegan en Vitality",
+        "en": "Play for Vitality",
         "players": [
           "gakgos",
-          "cryogen",
-          "gryffinn",
-          "massu"
+          "targamas",
+          "sheo",
+          "fiesta-an-hyeon-seo"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:BNK FEARX:2026",
-        "es": "Jugaron en BNK FEARX en 2026",
-        "en": "Played for BNK FEARX in 2026",
+        "id": "teamyear:RED Canids:2023",
+        "es": "Jugaron en RED Canids en 2023",
+        "en": "Played for RED Canids in 2023",
         "players": [
-          "raptor-jeon-eo-jin",
-          "taeyoon-kim-tae-yoon",
-          "clear-song-hyeon-min",
-          "daystar"
+          "scamber",
+          "titan",
+          "boal",
+          "frosty-jose-eduardo"
         ]
       },
       {
         "level": 3,
-        "id": "msi",
-        "es": "Campeones del MSI",
-        "en": "MSI champions",
+        "id": "roles:ADC:Support",
+        "es": "Han jugado de ADC y de Support",
+        "en": "Have played ADC and Support",
         "players": [
-          "gala",
-          "wunder",
-          "kanavi",
-          "canyon"
+          "ayu-andrey-saraiva",
+          "ycx",
+          "wink",
+          "corejj"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Bilibili Gaming:Weibo Gaming",
-        "es": "Pasaron por Bilibili Gaming y por Weibo Gaming",
-        "en": "Played for both Bilibili Gaming and Weibo Gaming",
+        "id": "initial:E",
+        "es": "Su apodo empieza por E",
+        "en": "Nickname starts with E",
         "players": [
-          "crisp",
-          "jwei",
-          "weiwei",
-          "on"
+          "erha",
+          "effort",
+          "eddie",
+          "execute"
         ]
       }
     ]
@@ -3025,50 +3025,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Turkey",
-        "es": "Son de Turquía",
-        "en": "Are from Turkey",
+        "id": "team:CTBC Flying Oyster",
+        "es": "Juegan en CTBC Flying Oyster",
+        "en": "Play for CTBC Flying Oyster",
         "players": [
-          "naak-nako",
-          "serin",
-          "gakgos",
-          "rhilech"
+          "shad0w",
+          "1jiang",
+          "kino",
+          "shunn"
         ]
       },
       {
         "level": 2,
-        "id": "debut:2015",
-        "es": "Debutaron en 2015",
-        "en": "Debuted in 2015",
+        "id": "teamyear:RNG:2022",
+        "es": "Jugaron en RNG en 2022",
+        "en": "Played for RNG in 2022",
         "players": [
-          "send0o",
-          "betty",
-          "ceos",
-          "larssen"
+          "bin-chen-ze-bin",
+          "breathe",
+          "xiaohu",
+          "gala"
         ]
       },
       {
         "level": 3,
-        "id": "title:PCS",
-        "es": "Campeones de la PCS",
-        "en": "PCS champions",
+        "id": "roles:Mid:Support",
+        "es": "Han jugado de Mid y de Support",
+        "en": "Have played Mid and Support",
         "players": [
-          "shiauc",
-          "junjia",
-          "kino",
-          "uniboy"
+          "toplop",
+          "nestea",
+          "erha",
+          "huhi"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:KT Rolster:Nongshim RedForce",
-        "es": "Pasaron por KT Rolster y por Nongshim RedForce",
-        "en": "Played for both KT Rolster and Nongshim RedForce",
+        "id": "twoteams:DRX:Hanwha Life Esports",
+        "es": "Pasaron por DRX y por Hanwha Life Esports",
+        "en": "Played for both DRX and Hanwha Life Esports",
         "players": [
+          "willer",
+          "doran-choi-hyeon-jun",
           "kingen",
-          "peter-jeong-yoon-su",
-          "lehends",
-          "taeyoon-kim-tae-yoon"
+          "deft"
         ]
       }
     ]
@@ -3078,26 +3078,26 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Team Liquid",
-        "es": "Juegan en Team Liquid",
-        "en": "Play for Team Liquid",
+        "id": "country:Poland",
+        "es": "Son de Polonia",
+        "en": "Are from Poland",
         "players": [
-          "corejj",
-          "quid",
-          "josedeodo",
-          "morgan"
+          "daglas",
+          "tracyn",
+          "harpoon",
+          "trymbi"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Team Heretics:2026",
-        "es": "Jugaron en Team Heretics en 2026",
-        "en": "Played for Team Heretics in 2026",
+        "id": "league:LLA",
+        "es": "Han jugado en la LLA",
+        "en": "Have played in the LLA",
         "players": [
-          "daglas",
-          "tracyn",
-          "hype-byeon-jeong-hyeon",
-          "sheo"
+          "lyonz",
+          "bardito",
+          "toplop",
+          "deokdam"
         ]
       },
       {
@@ -3106,22 +3106,22 @@
         "es": "Campeones de la PCS",
         "en": "PCS champions",
         "players": [
-          "rest",
-          "kaiwing",
-          "kino",
-          "junjia"
+          "mission",
+          "shiauc",
+          "hongsuo",
+          "betty"
         ]
       },
       {
         "level": 4,
-        "id": "initial:T",
-        "es": "Su apodo empieza por T",
-        "en": "Nickname starts with T",
+        "id": "twoteams:Ninjas in Pyjamas.CN:Top Esports",
+        "es": "Pasaron por Ninjas in Pyjamas.CN y por Top Esports",
+        "en": "Played for both Ninjas in Pyjamas.CN and Top Esports",
         "players": [
-          "tatu-pedro-seixas",
-          "tangyuan",
-          "teddy",
-          "tarzan-lee-seung-yong"
+          "aki-mao-an",
+          "zhuo",
+          "rookie",
+          "niket"
         ]
       }
     ]
@@ -3131,50 +3131,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Poland",
-        "es": "Son de Polonia",
-        "en": "Are from Poland",
+        "id": "team:Top Esports",
+        "es": "Juegan en Top Esports",
+        "en": "Play for Top Esports",
         "players": [
-          "trymbi",
-          "inspired",
-          "tracyn",
-          "daglas"
+          "zhuo",
+          "jiaqi",
+          "jackeylove",
+          "hongq"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Gen.G:2024",
-        "es": "Jugaron en Gen.G en 2024",
-        "en": "Played for Gen.G in 2024",
+        "id": "teamyear:GIANTX:2026",
+        "es": "Jugaron en GIANTX en 2026",
+        "en": "Played for GIANTX in 2026",
         "players": [
-          "lehends",
-          "canyon",
-          "kiin",
-          "peyz"
+          "jun-yoon-se-jun",
+          "oscarinin",
+          "isma",
+          "noah-oh-hyeon-taek"
         ]
       },
       {
         "level": 3,
-        "id": "title:LJL",
-        "es": "Campeones de la LJL",
-        "en": "LJL champions",
+        "id": "title:LCO",
+        "es": "Campeones de la LCO",
+        "en": "LCO champions",
         "players": [
-          "aria-lee-ga-eul",
-          "van1",
-          "vsta",
-          "marble"
+          "whynot",
+          "daystar",
+          "biopanther",
+          "scxtt"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:FPX:Weibo Gaming",
-        "es": "Pasaron por FPX y por Weibo Gaming",
-        "en": "Played for both FPX and Weibo Gaming",
+        "id": "twoteams:Dplus Kia:Gen.G",
+        "es": "Pasaron por Dplus Kia y por Gen.G",
+        "en": "Played for both Dplus Kia and Gen.G",
         "players": [
-          "crisp",
-          "jwei",
-          "tian",
-          "h4cker"
+          "siwoo",
+          "doran-choi-hyeon-jun",
+          "canyon",
+          "kellin"
         ]
       }
     ]
@@ -3184,50 +3184,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:United States",
-        "es": "Son de Estados Unidos",
-        "en": "Are from United States",
+        "id": "team:Team WE",
+        "es": "Juegan en Team WE",
+        "en": "Play for Team WE",
         "players": [
-          "zeyzal",
-          "yeon-sean-sung",
-          "dhokla",
-          "sajed"
+          "tyrion",
+          "monki",
+          "cube-dai-yi",
+          "erha"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:KT Rolster:2023",
-        "es": "Jugaron en KT Rolster en 2023",
-        "en": "Played for KT Rolster in 2023",
+        "id": "teamyear:CTBC Flying Oyster:2026",
+        "es": "Jugaron en CTBC Flying Oyster en 2026",
+        "en": "Played for CTBC Flying Oyster in 2026",
         "players": [
-          "kiin",
-          "lehends",
-          "aiming",
-          "bdd"
+          "shad0w",
+          "pungyeon",
+          "pout",
+          "2274"
         ]
       },
       {
         "level": 3,
-        "id": "title:LJL",
-        "es": "Campeones de la LJL",
-        "en": "LJL champions",
+        "id": "title:LFL",
+        "es": "Campeones de la LFL",
+        "en": "LFL champions",
         "players": [
-          "vsta",
-          "van1",
-          "marble",
-          "aria-lee-ga-eul"
+          "serin",
+          "slowq",
+          "fleshy",
+          "jopa"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Oh My God:Weibo Gaming",
-        "es": "Pasaron por Oh My God y por Weibo Gaming",
-        "en": "Played for both Oh My God and Weibo Gaming",
+        "id": "twoteams:DRX:Dplus Kia",
+        "es": "Pasaron por DRX y por Dplus Kia",
+        "en": "Played for both DRX and Dplus Kia",
         "players": [
-          "h4cker",
-          "breathe",
-          "ale",
-          "angel-xiang-tao"
+          "beryl",
+          "kingen",
+          "deft",
+          "doran-choi-hyeon-jun"
         ]
       }
     ]
@@ -3237,50 +3237,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Fnatic",
-        "es": "Juegan en Fnatic",
-        "en": "Play for Fnatic",
+        "id": "country:Philippines",
+        "es": "Son de Filipinas",
+        "en": "Are from Philippines",
         "players": [
-          "vladi",
-          "lospa",
-          "upset",
-          "razork"
+          "sheiden",
+          "krimson-karl-justin-guevarra",
+          "celest",
+          "moopz-marc-jazztine-barrion"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Nongshim RedForce:2026",
-        "es": "Jugaron en Nongshim RedForce en 2026",
-        "en": "Played for Nongshim RedForce in 2026",
+        "id": "teamyear:RNG:2023",
+        "es": "Jugaron en RNG en 2023",
+        "en": "Played for RNG in 2023",
         "players": [
-          "taeyoon-kim-tae-yoon",
-          "scout",
-          "lehends",
-          "kingen"
+          "angel-xiang-tao",
+          "gala",
+          "ming-shi-sen-ming",
+          "breathe"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCS",
-        "es": "Campeones de la LCS",
-        "en": "LCS champions",
+        "id": "title:LLA",
+        "es": "Campeones de la LLA",
+        "en": "LLA champions",
         "players": [
-          "jojopyun",
-          "tactical",
-          "srtty",
-          "zven"
+          "josedeodo",
+          "ceo",
+          "mireu",
+          "cody"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:EDG:Weibo Gaming",
-        "es": "Pasaron por EDG y por Weibo Gaming",
-        "en": "Played for both EDG and Weibo Gaming",
+        "id": "twoteams:Cloud9:FlyQuest",
+        "es": "Pasaron por Cloud9 y por FlyQuest",
+        "en": "Played for both Cloud9 and FlyQuest",
         "players": [
-          "xiaohao",
-          "ale",
-          "zdz",
-          "jiejie"
+          "impact",
+          "tactical",
+          "palafox",
+          "licorice"
         ]
       }
     ]
@@ -3343,50 +3343,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Brazil",
-        "es": "Son de Brasil",
-        "en": "Are from Brazil",
+        "id": "country:Australia",
+        "es": "Son de Australia",
+        "en": "Are from Australia",
         "players": [
-          "ayu-andrey-saraiva",
-          "guigo",
-          "uzent",
-          "scamber"
+          "fbi",
+          "srtty",
+          "biopanther",
+          "fudge"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Bilibili Gaming:2022",
-        "es": "Jugaron en Bilibili Gaming en 2022",
-        "en": "Played for Bilibili Gaming in 2022",
+        "id": "teamyear:Gen.G:2022",
+        "es": "Jugaron en Gen.G en 2022",
+        "en": "Played for Gen.G in 2022",
         "players": [
-          "bin-chen-ze-bin",
-          "breathe",
-          "weiwei",
-          "crisp"
+          "youngjae",
+          "doran-choi-hyeon-jun",
+          "chovy",
+          "ruler"
         ]
       },
       {
         "level": 3,
-        "id": "title:LEC",
-        "es": "Campeones de la LEC",
-        "en": "LEC champions",
+        "id": "majors:LCS:LEC",
+        "es": "Han jugado en la LCS y en la LEC",
+        "en": "Have played in the LCS and the LEC",
         "players": [
-          "wunder",
-          "mikyx",
-          "canna",
-          "alvaro-alvaro-fernandez"
+          "lider",
+          "fleshy",
+          "naak-nako",
+          "jojopyun"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:KT Rolster:Nongshim RedForce",
-        "es": "Pasaron por KT Rolster y por Nongshim RedForce",
-        "en": "Played for both KT Rolster and Nongshim RedForce",
+        "id": "initial:H",
+        "es": "Su apodo empieza por H",
+        "en": "Nickname starts with H",
         "players": [
-          "kingen",
-          "effort",
-          "pyosik",
-          "deokdam"
+          "hwichan",
+          "hans-sama",
+          "harp",
+          "hui-xu-da"
         ]
       }
     ]
@@ -3555,50 +3555,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:JD Gaming",
-        "es": "Juegan en JD Gaming",
-        "en": "Play for JD Gaming",
+        "id": "country:Brazil",
+        "es": "Son de Brasil",
+        "en": "Are from Brazil",
         "players": [
-          "xiaoxu",
-          "vampire",
-          "xiaofang",
-          "junjia"
+          "frosty-jose-eduardo",
+          "boal",
+          "tatu-pedro-seixas",
+          "tutsz"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Fnatic:2025",
-        "es": "Jugaron en Fnatic en 2025",
-        "en": "Played for Fnatic in 2025",
+        "id": "teamyear:Top Esports:2024",
+        "es": "Jugaron en Top Esports en 2024",
+        "en": "Played for Top Esports in 2024",
         "players": [
-          "mikyx",
-          "oscarinin",
-          "upset",
-          "razork"
+          "meiko",
+          "niket",
+          "369",
+          "jackeylove"
         ]
       },
       {
         "level": 3,
-        "id": "title:VCS",
-        "es": "Campeones de la VCS",
-        "en": "VCS champions",
+        "id": "title:LEC",
+        "es": "Campeones de la LEC",
+        "en": "LEC champions",
         "players": [
-          "gury",
-          "siuloong",
-          "sansan",
-          "artemis-tran-quoc-hung"
+          "elyoya",
+          "mikyx",
+          "larssen",
+          "vladi"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:BNK FEARX:KT Rolster",
-        "es": "Pasaron por BNK FEARX y por KT Rolster",
-        "en": "Played for both BNK FEARX and KT Rolster",
+        "id": "twoteams:Dplus Kia:Hanwha Life Esports",
+        "es": "Pasaron por Dplus Kia y por Hanwha Life Esports",
+        "en": "Played for both Dplus Kia and Hanwha Life Esports",
         "players": [
-          "kellin",
-          "noah-oh-hyeon-taek",
-          "raptor-jeon-eo-jin",
-          "vicla"
+          "kingen",
+          "delight",
+          "doran-choi-hyeon-jun",
+          "canyon"
         ]
       }
     ]
@@ -3661,50 +3661,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Vietnam",
-        "es": "Son de Vietnam",
-        "en": "Are from Vietnam",
+        "id": "team:G2",
+        "es": "Juegan en G2",
+        "en": "Play for G2",
         "players": [
-          "kiaya",
-          "sansan",
-          "eddie",
-          "siuloong"
+          "send0o",
+          "lyncas",
+          "mikyx",
+          "caps"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Team WE:2025",
-        "es": "Jugaron en Team WE en 2025",
-        "en": "Played for Team WE in 2025",
+        "id": "teamyear:Gen.G:2025",
+        "es": "Jugaron en Gen.G en 2025",
+        "en": "Played for Gen.G in 2025",
         "players": [
-          "vampire",
-          "monki",
-          "karis",
-          "cube-dai-yi"
+          "canyon",
+          "chovy",
+          "ruler",
+          "kiin"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCS",
-        "es": "Campeones de la LCS",
-        "en": "LCS champions",
+        "id": "title:PCS",
+        "es": "Campeones de la PCS",
+        "en": "PCS champions",
         "players": [
-          "fudge",
-          "palafox",
-          "zven",
-          "gakgos"
+          "rest",
+          "xiaoxiang-liao-yi-xiang",
+          "betty",
+          "kaiwing"
         ]
       },
       {
         "level": 4,
-        "id": "initial:W",
-        "es": "Su apodo empieza por W",
-        "en": "Nickname starts with W",
+        "id": "initial:O",
+        "es": "Su apodo empieza por O",
+        "en": "Nickname starts with O",
         "players": [
-          "way-han-gil",
-          "wei-yan-yang-wei",
-          "willer",
-          "wunder"
+          "on",
+          "oscarinin",
+          "orca-kuo-cheng-han",
+          "oner"
         ]
       }
     ]
@@ -3714,50 +3714,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Vitality",
-        "es": "Juegan en Vitality",
-        "en": "Play for Vitality",
+        "id": "team:Karmine Corp",
+        "es": "Juegan en Karmine Corp",
+        "en": "Play for Karmine Corp",
         "players": [
-          "fiesta-an-hyeon-seo",
-          "lyncas",
-          "carzzy",
-          "naak-nako"
+          "canna",
+          "kyeahoo",
+          "caliste",
+          "busio"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Team Liquid:2021",
-        "es": "Jugaron en Team Liquid en 2021",
-        "en": "Played for Team Liquid in 2021",
+        "id": "teamyear:Dplus Kia:2026",
+        "es": "Jugaron en Dplus Kia en 2026",
+        "en": "Played for Dplus Kia in 2026",
         "players": [
-          "yeon-sean-sung",
-          "corejj",
-          "tactical",
-          "dhokla"
+          "career",
+          "lucid-choi-yong-hyeok",
+          "showmaker",
+          "smash-shin-geum-jae"
         ]
       },
       {
         "level": 3,
-        "id": "title:PCS",
-        "es": "Campeones de la PCS",
-        "en": "PCS champions",
+        "id": "roles:ADC:Support",
+        "es": "Han jugado de ADC y de Support",
+        "en": "Have played ADC and Support",
         "players": [
-          "junjia",
-          "woody",
-          "flauren",
-          "pop9"
+          "corejj",
+          "wink",
+          "ayu-andrey-saraiva",
+          "ycx"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:JD Gaming:Team WE",
-        "es": "Pasaron por JD Gaming y por Team WE",
-        "en": "Played for both JD Gaming and Team WE",
+        "id": "twoteams:CTBC Flying Oyster:Ground Zero Gaming",
+        "es": "Pasaron por CTBC Flying Oyster y por Ground Zero Gaming",
+        "en": "Played for both CTBC Flying Oyster and Ground Zero Gaming",
         "players": [
-          "hope-wang-jie",
-          "zhuo",
-          "vampire",
-          "missing"
+          "shunn",
+          "kaiwing",
+          "kino",
+          "jimien"
         ]
       }
     ]
@@ -3767,50 +3767,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Vivo Keyd Stars",
-        "es": "Juegan en Vivo Keyd Stars",
-        "en": "Play for Vivo Keyd Stars",
+        "id": "team:paiN Gaming",
+        "es": "Juegan en paiN Gaming",
+        "en": "Play for paiN Gaming",
         "players": [
-          "jeskla",
-          "mireu",
-          "disamis",
-          "zekas"
+          "cariok",
+          "keine",
+          "boal",
+          "rabelo"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:EDG:2023",
-        "es": "Jugaron en EDG en 2023",
-        "en": "Played for EDG in 2023",
+        "id": "teamyear:T1:2020",
+        "es": "Jugaron en T1 en 2020",
+        "en": "Played for T1 in 2020",
         "players": [
-          "jiejie",
-          "meiko",
-          "fisher-lee-jeong-tae",
-          "about"
+          "faker",
+          "gumayusi",
+          "clozer",
+          "canna"
         ]
       },
       {
         "level": 3,
-        "id": "title:LTA",
-        "es": "Campeones de la LTA",
-        "en": "LTA champions",
+        "id": "title:LCS",
+        "es": "Campeones de la LCS",
+        "en": "LCS champions",
         "players": [
-          "massu",
-          "apa-eain-stearns",
-          "impact",
-          "gakgos"
+          "inspired",
+          "blaber",
+          "morgan",
+          "palafox"
         ]
       },
       {
         "level": 4,
-        "id": "digit",
-        "es": "Llevan un número en el apodo",
-        "en": "Have a number in their nickname",
+        "id": "initial:K",
+        "es": "Su apodo empieza por K",
+        "en": "Nickname starts with K",
         "players": [
-          "369",
-          "5t5",
-          "van1",
-          "1jiang"
+          "kakkun",
+          "kael-kim-jin-hong",
+          "keria",
+          "kellin"
         ]
       }
     ]
@@ -3820,50 +3820,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Weibo Gaming",
-        "es": "Juegan en Weibo Gaming",
-        "en": "Play for Weibo Gaming",
+        "id": "team:LOUD",
+        "es": "Juegan en LOUD",
+        "en": "Play for LOUD",
         "players": [
-          "elk",
-          "xiaohu",
-          "ale",
-          "jwei"
+          "curty",
+          "mago",
+          "kaze-lucas-fe",
+          "bull"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Team Liquid:2026",
-        "es": "Jugaron en Team Liquid en 2026",
-        "en": "Played for Team Liquid in 2026",
+        "id": "teamyear:EDG:2024",
+        "es": "Jugaron en EDG en 2024",
+        "en": "Played for EDG in 2024",
         "players": [
-          "yeon-sean-sung",
-          "corejj",
-          "quid",
-          "morgan"
+          "monki",
+          "jiejie",
+          "solokill",
+          "ale"
         ]
       },
       {
         "level": 3,
-        "id": "title:LFL",
-        "es": "Campeones de la LFL",
-        "en": "LFL champions",
+        "id": "msi",
+        "es": "Campeones del MSI",
+        "en": "MSI champions",
         "players": [
-          "yike",
-          "slowq",
-          "serin",
-          "fleshy"
+          "xiaohu",
+          "gumayusi",
+          "mikyx",
+          "delight"
         ]
       },
       {
         "level": 4,
-        "id": "initial:S",
-        "es": "Su apodo empieza por S",
-        "en": "Nickname starts with S",
+        "id": "surname:Nguyễn",
+        "es": "Se apellidan Nguyễn",
+        "en": "Have the surname Nguyễn",
         "players": [
-          "shiauc",
-          "sheer",
-          "stepz-eloy-rodriguez",
-          "sinatra"
+          "siuloong",
+          "harky",
+          "pun",
+          "umi-nguyen-the-duong"
         ]
       }
     ]
@@ -3873,50 +3873,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:RED Canids",
-        "es": "Juegan en RED Canids",
-        "en": "Play for RED Canids",
+        "id": "team:CTBC Flying Oyster",
+        "es": "Juegan en CTBC Flying Oyster",
+        "en": "Play for CTBC Flying Oyster",
         "players": [
-          "fuuu",
-          "frosty-jose-eduardo",
-          "stepz-eloy-rodriguez",
-          "zynts"
+          "1jiang",
+          "pout",
+          "doggo",
+          "rest"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Fnatic:2026",
-        "es": "Jugaron en Fnatic en 2026",
-        "en": "Played for Fnatic in 2026",
+        "id": "teamyear:Natus Vincere:2025",
+        "es": "Jugaron en Natus Vincere en 2025",
+        "en": "Played for Natus Vincere in 2025",
         "players": [
-          "upset",
-          "lospa",
-          "soboro",
-          "razork"
+          "samd",
+          "adam-adam-maanane",
+          "malrang",
+          "execute"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCK",
-        "es": "Campeones de la LCK",
-        "en": "LCK champions",
+        "id": "roles:Mid:Support",
+        "es": "Han jugado de Mid y de Support",
+        "en": "Have played Mid and Support",
         "players": [
-          "lucid-choi-yong-hyeok",
-          "doran-choi-hyeon-jun",
-          "teddy",
-          "bluffing"
+          "erha",
+          "huhi",
+          "toplop",
+          "nestea"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:LNG Esports:Weibo Gaming",
-        "es": "Pasaron por LNG Esports y por Weibo Gaming",
-        "en": "Played for both LNG Esports and Weibo Gaming",
+        "id": "surname:Zhang",
+        "es": "Se apellidan Zhang",
+        "en": "Have the surname Zhang",
         "players": [
-          "tarzan-lee-seung-yong",
-          "zika",
-          "ale",
-          "weiwei"
+          "wink",
+          "haichao",
+          "ziye",
+          "renard"
         ]
       }
     ]
@@ -3926,50 +3926,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:G2",
-        "es": "Juegan en G2",
-        "en": "Play for G2",
+        "id": "country:Taiwan",
+        "es": "Son de Taiwán",
+        "en": "Are from Taiwan",
         "players": [
-          "hans-sama",
-          "send0o",
-          "labrov",
-          "brokenblade"
+          "kongyue",
+          "husha",
+          "betty",
+          "feng-chen-chun-feng"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:CTBC Flying Oyster:2026",
-        "es": "Jugaron en CTBC Flying Oyster en 2026",
-        "en": "Played for CTBC Flying Oyster in 2026",
+        "id": "teamyear:Cloud9:2024",
+        "es": "Jugaron en Cloud9 en 2024",
+        "en": "Played for Cloud9 in 2024",
         "players": [
-          "doggo",
-          "shad0w",
-          "rest",
-          "pout"
+          "berserker-kim-min-cheol",
+          "vulcan-philippe-laflamme",
+          "thanatos-park-seung-gyu",
+          "blaber"
         ]
       },
       {
         "level": 3,
-        "id": "title:LLA",
-        "es": "Campeones de la LLA",
-        "en": "LLA champions",
+        "id": "title:LCK",
+        "es": "Campeones de la LCK",
+        "en": "LCK champions",
         "players": [
-          "ackerman-gabriel-aparicio",
-          "ceo",
-          "keine",
-          "zothve"
+          "oner",
+          "doran-choi-hyeon-jun",
+          "duro",
+          "gumayusi"
         ]
       },
       {
         "level": 4,
-        "id": "surname:Chen",
-        "es": "Se apellidan Chen",
-        "en": "Have the surname Chen",
+        "id": "twoteams:LNG Esports:Weibo Gaming",
+        "es": "Pasaron por LNG Esports y por Weibo Gaming",
+        "en": "Played for both LNG Esports and Weibo Gaming",
         "players": [
-          "bin-chen-ze-bin",
-          "dorian",
-          "banye",
-          "breathe"
+          "gala",
+          "hang",
+          "weiwei",
+          "zika"
         ]
       }
     ]
@@ -3979,50 +3979,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:France",
-        "es": "Son de Francia",
-        "en": "Are from France",
+        "id": "team:DetonatioN FocusMe",
+        "es": "Juegan en DetonatioN FocusMe",
+        "en": "Play for DetonatioN FocusMe",
         "players": [
-          "caliste",
-          "skewmond",
-          "sheo",
-          "hans-sama"
+          "momo-sora-tobita",
+          "kakkun",
+          "harp",
+          "fisher-lee-jeong-tae"
         ]
       },
       {
         "level": 2,
-        "id": "debut:2021",
-        "es": "Debutaron en 2021",
-        "en": "Debuted in 2021",
+        "id": "teamyear:DRX:2026",
+        "es": "Jugaron en DRX en 2026",
+        "en": "Played for DRX in 2026",
         "players": [
-          "starry",
-          "climber",
-          "1xn",
-          "smash-shin-geum-jae"
+          "vincenzo-ha-seung-min",
+          "andil",
+          "willer",
+          "jiwoo"
         ]
       },
       {
         "level": 3,
-        "id": "title:LJL",
-        "es": "Campeones de la LJL",
-        "en": "LJL champions",
+        "id": "title:LLA",
+        "es": "Campeones de la LLA",
+        "en": "LLA champions",
         "players": [
-          "vsta",
-          "van1",
-          "marble",
-          "aria-lee-ga-eul"
+          "zothve",
+          "josedeodo",
+          "cody",
+          "ackerman-gabriel-aparicio"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:RED Canids:Vivo Keyd Stars",
-        "es": "Pasaron por RED Canids y por Vivo Keyd Stars",
-        "en": "Played for both RED Canids and Vivo Keyd Stars",
+        "id": "twoteams:Fnatic:Team Heretics",
+        "es": "Pasaron por Fnatic y por Team Heretics",
+        "en": "Played for both Fnatic and Team Heretics",
         "players": [
-          "morttheus",
-          "guigo",
-          "boal",
-          "scamber"
+          "trymbi",
+          "razork",
+          "wunder",
+          "jun-yoon-se-jun"
         ]
       }
     ]
@@ -4032,50 +4032,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Team Heretics",
-        "es": "Juegan en Team Heretics",
-        "en": "Play for Team Heretics",
+        "id": "team:Leviatan",
+        "es": "Juegan en Leviatan",
+        "en": "Play for Leviatan",
         "players": [
-          "serin",
-          "way-han-gil",
-          "hype-byeon-jeong-hyeon",
-          "tracyn"
+          "devost",
+          "toplop",
+          "booki",
+          "enga"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:LNG Esports:2025",
-        "es": "Jugaron en LNG Esports en 2025",
-        "en": "Played for LNG Esports in 2025",
+        "id": "teamyear:EDG:2026",
+        "es": "Jugaron en EDG en 2026",
+        "en": "Played for EDG in 2026",
         "players": [
-          "xiaofang",
-          "weiwei",
-          "photic",
-          "lp"
+          "angel-xiang-tao",
+          "zdz",
+          "leave",
+          "xiaohao"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCP",
-        "es": "Campeones de la LCP",
-        "en": "LCP champions",
+        "id": "title:LFL",
+        "es": "Campeones de la LFL",
+        "en": "LFL champions",
         "players": [
-          "pun",
-          "rest",
-          "junjia",
-          "eddie"
+          "parus",
+          "vladi",
+          "adam-adam-maanane",
+          "piero-kim-jung-hun"
         ]
       },
       {
         "level": 4,
-        "id": "initial:I",
-        "es": "Su apodo empieza por I",
-        "en": "Nickname starts with I",
+        "id": "initial:R",
+        "es": "Su apodo empieza por R",
+        "en": "Nickname starts with R",
         "players": [
-          "isma",
-          "impact",
-          "isles",
-          "inspired"
+          "renard",
+          "rhilech",
+          "robo",
+          "rookie"
         ]
       }
     ]
@@ -4085,50 +4085,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:Team Liquid",
-        "es": "Juegan en Team Liquid",
-        "en": "Play for Team Liquid",
+        "id": "country:France",
+        "es": "Son de Francia",
+        "en": "Are from France",
         "players": [
-          "yeon-sean-sung",
-          "corejj",
-          "morgan",
-          "quid"
+          "isma",
+          "adam-adam-maanane",
+          "3xa",
+          "zicssi"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:JD Gaming:2022",
-        "es": "Jugaron en JD Gaming en 2022",
-        "en": "Played for JD Gaming in 2022",
+        "id": "teamyear:Cloud9:2022",
+        "es": "Jugaron en Cloud9 en 2022",
+        "en": "Played for Cloud9 in 2022",
         "players": [
-          "369",
-          "hope-wang-jie",
-          "missing",
-          "kanavi"
+          "berserker-kim-min-cheol",
+          "fudge",
+          "sheiden",
+          "blaber"
         ]
       },
       {
         "level": 3,
-        "id": "title:LEC",
-        "es": "Campeones de la LEC",
-        "en": "LEC champions",
+        "id": "worlds",
+        "es": "Campeones del mundo",
+        "en": "World champions",
         "players": [
-          "canna",
-          "carzzy",
-          "wunder",
-          "caliste"
+          "xun",
+          "meiko",
+          "on",
+          "gumayusi"
         ]
       },
       {
         "level": 4,
-        "id": "initial:X",
-        "es": "Su apodo empieza por X",
-        "en": "Nickname starts with X",
+        "id": "twoteams:EDG:Team WE",
+        "es": "Pasaron por EDG y por Team WE",
+        "en": "Played for both EDG and Team WE",
         "players": [
-          "xiaohu",
-          "xiaohao",
-          "xiaoxiang-liao-yi-xiang",
-          "xiaoxia"
+          "fofo",
+          "leave",
+          "about",
+          "monki"
         ]
       }
     ]
@@ -4138,50 +4138,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:ThunderTalk Gaming",
-        "es": "Juegan en ThunderTalk Gaming",
-        "en": "Play for ThunderTalk Gaming",
+        "id": "country:Vietnam",
+        "es": "Son de Vietnam",
+        "en": "Are from Vietnam",
         "players": [
-          "keshi-li-qing-hua",
-          "ahn",
-          "feather",
-          "heru"
+          "cryogen",
+          "harky",
+          "gury",
+          "pun"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Vitality:2026",
-        "es": "Jugaron en Vitality en 2026",
-        "en": "Played for Vitality in 2026",
+        "id": "teamyear:Gen.G:2021",
+        "es": "Jugaron en Gen.G en 2021",
+        "en": "Played for Gen.G in 2021",
         "players": [
-          "carzzy",
-          "naak-nako",
-          "fleshy",
-          "fiesta-an-hyeon-seo"
+          "ruler",
+          "bdd",
+          "karis",
+          "burdol"
         ]
       },
       {
         "level": 3,
-        "id": "title:LLA",
-        "es": "Campeones de la LLA",
-        "en": "LLA champions",
+        "id": "title:LJL",
+        "es": "Campeones de la LJL",
+        "en": "LJL champions",
         "players": [
-          "josedeodo",
-          "ceo",
-          "mireu",
-          "zothve"
+          "washidai",
+          "aria-lee-ga-eul",
+          "van1",
+          "vsta"
         ]
       },
       {
         "level": 4,
-        "id": "initial:R",
-        "es": "Su apodo empieza por R",
-        "en": "Nickname starts with R",
+        "id": "initial:Z",
+        "es": "Su apodo empieza por Z",
+        "en": "Nickname starts with Z",
         "players": [
-          "rest",
-          "ruler",
-          "razork",
-          "raptor-jeon-eo-jin"
+          "zamudo",
+          "zeka-kim-geon-woo",
+          "ziye",
+          "zynts"
         ]
       }
     ]
@@ -4191,50 +4191,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:RED Canids",
-        "es": "Juegan en RED Canids",
-        "en": "Play for RED Canids",
+        "id": "country:Brazil",
+        "es": "Son de Brasil",
+        "en": "Are from Brazil",
         "players": [
-          "stepz-eloy-rodriguez",
-          "fuuu",
+          "ceos",
           "zynts",
-          "frosty-jose-eduardo"
+          "boal",
+          "robo"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Weibo Gaming:2024",
-        "es": "Jugaron en Weibo Gaming en 2024",
-        "en": "Played for Weibo Gaming in 2024",
+        "id": "teamyear:DRX:2024",
+        "es": "Jugaron en DRX en 2024",
+        "en": "Played for DRX in 2024",
         "players": [
-          "zdz",
-          "crisp",
-          "erha",
-          "breathe"
+          "setab",
+          "frog-lee-min-hoi",
+          "kyeahoo",
+          "teddy"
         ]
       },
       {
         "level": 3,
-        "id": "title:VCS",
-        "es": "Campeones de la VCS",
-        "en": "VCS champions",
+        "id": "title:LCO",
+        "es": "Campeones de la LCO",
+        "en": "LCO champions",
         "players": [
-          "pout",
-          "sansan",
-          "kiaya",
-          "siuloong"
+          "whynot",
+          "scxtt",
+          "daystar",
+          "biopanther"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Hanwha Life Esports:KT Rolster",
-        "es": "Pasaron por Hanwha Life Esports y por KT Rolster",
-        "en": "Played for both Hanwha Life Esports and KT Rolster",
+        "id": "initial:Y",
+        "es": "Su apodo empieza por Y",
+        "en": "Nickname starts with Y",
         "players": [
-          "kingen",
-          "doran-choi-hyeon-jun",
-          "deft",
-          "lehends"
+          "yike",
+          "yukino",
+          "yakkey",
+          "yeon-sean-sung"
         ]
       }
     ]
@@ -4244,50 +4244,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:Australia",
-        "es": "Son de Australia",
-        "en": "Are from Australia",
+        "id": "team:Dplus Kia",
+        "es": "Juegan en Dplus Kia",
+        "en": "Play for Dplus Kia",
         "players": [
-          "fudge",
-          "srtty",
-          "isles",
-          "fbi"
+          "beryl",
+          "kanavi",
+          "doran-choi-hyeon-jun",
+          "showmaker"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:RNG:2024",
-        "es": "Jugaron en RNG en 2024",
-        "en": "Played for RNG in 2024",
+        "id": "teamyear:LNG Esports:2025",
+        "es": "Jugaron en LNG Esports en 2025",
+        "en": "Played for LNG Esports in 2025",
         "players": [
-          "tangyuan",
           "lp",
-          "breathe",
-          "wei-yan-yang-wei"
+          "weiwei",
+          "zhuo",
+          "photic"
         ]
       },
       {
         "level": 3,
-        "id": "title:CBLOL",
-        "es": "Campeones de la CBLOL",
-        "en": "CBLOL champions",
+        "id": "title:PCS",
+        "es": "Campeones de la PCS",
+        "en": "PCS champions",
         "players": [
-          "ayu-andrey-saraiva",
-          "frosty-jose-eduardo",
-          "stepz-eloy-rodriguez",
-          "zynts"
+          "hermes-lin-you-ju",
+          "shunn",
+          "kaiwing",
+          "xiaoxiang-liao-yi-xiang"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Gen.G:KT Rolster",
-        "es": "Pasaron por Gen.G y por KT Rolster",
-        "en": "Played for both Gen.G and KT Rolster",
+        "id": "twoteams:LOUD:RED Canids",
+        "es": "Pasaron por LOUD y por RED Canids",
+        "en": "Played for both LOUD and RED Canids",
         "players": [
-          "cuzz",
-          "doran-choi-hyeon-jun",
-          "bdd",
-          "lehends"
+          "kaze-lucas-fe",
+          "mago",
+          "robo",
+          "rabelo"
         ]
       }
     ]
@@ -4350,50 +4350,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:LNG Esports",
-        "es": "Juegan en LNG Esports",
-        "en": "Play for LNG Esports",
+        "id": "team:GIANTX",
+        "es": "Juegan en GIANTX",
+        "en": "Play for GIANTX",
         "players": [
-          "sheer",
-          "missing",
-          "weiwei",
-          "5t5"
+          "harpoon",
+          "isma",
+          "feisty",
+          "piero-kim-jung-hun"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:BNK FEARX:2025",
-        "es": "Jugaron en BNK FEARX en 2025",
-        "en": "Played for BNK FEARX in 2025",
+        "id": "teamyear:Ninjas in Pyjamas.CN:2024",
+        "es": "Jugaron en Ninjas in Pyjamas.CN en 2024",
+        "en": "Played for Ninjas in Pyjamas.CN in 2024",
         "players": [
-          "kellin",
-          "diable",
-          "vicla",
-          "raptor-jeon-eo-jin"
+          "photic",
+          "rookie",
+          "aki-mao-an",
+          "zhuo"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCS",
-        "es": "Campeones de la LCS",
-        "en": "LCS champions",
+        "id": "title:LCP",
+        "es": "Campeones de la LCP",
+        "en": "LCP champions",
         "players": [
-          "fudge",
-          "busio",
-          "yeon-sean-sung",
-          "hans-sama"
+          "hizto",
+          "doggo",
+          "hongq",
+          "rest"
         ]
       },
       {
         "level": 4,
-        "id": "initial:T",
-        "es": "Su apodo empieza por T",
-        "en": "Nickname starts with T",
+        "id": "initial:O",
+        "es": "Su apodo empieza por O",
+        "en": "Nickname starts with O",
         "players": [
-          "tian",
-          "tactical",
-          "tatu-pedro-seixas",
-          "trymbi"
+          "on",
+          "oner",
+          "oscarinin",
+          "orca-kuo-cheng-han"
         ]
       }
     ]
@@ -4403,50 +4403,50 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:KT Rolster",
-        "es": "Juegan en KT Rolster",
-        "en": "Play for KT Rolster",
+        "id": "team:Vivo Keyd Stars",
+        "es": "Juegan en Vivo Keyd Stars",
+        "en": "Play for Vivo Keyd Stars",
         "players": [
-          "raptor-jeon-eo-jin",
-          "bdd",
-          "kellin",
-          "jiwoo"
+          "wizer",
+          "scamber",
+          "jeskla",
+          "zekas"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Cloud9:2021",
-        "es": "Jugaron en Cloud9 en 2021",
-        "en": "Played for Cloud9 in 2021",
+        "id": "teamyear:CTBC Flying Oyster:2026",
+        "es": "Jugaron en CTBC Flying Oyster en 2026",
+        "en": "Played for CTBC Flying Oyster in 2026",
         "players": [
-          "isles",
-          "fudge",
-          "zven",
-          "blaber"
+          "kino",
+          "doggo",
+          "2274",
+          "rest"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCO",
-        "es": "Campeones de la LCO",
-        "en": "LCO champions",
+        "id": "title:LCS",
+        "es": "Campeones de la LCS",
+        "en": "LCS champions",
         "players": [
-          "scxtt",
-          "daystar",
-          "biopanther",
-          "whynot"
+          "brokenblade",
+          "jojopyun",
+          "massu",
+          "quad"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:FPX:Top Esports",
-        "es": "Pasaron por FPX y por Top Esports",
-        "en": "Played for both FPX and Top Esports",
+        "id": "twoteams:EDG:Weibo Gaming",
+        "es": "Pasaron por EDG y por Weibo Gaming",
+        "en": "Played for both EDG and Weibo Gaming",
         "players": [
-          "hang",
-          "jiaqi",
-          "qiuqiu-zhang-ming",
-          "crisp"
+          "jiejie",
+          "ale",
+          "xiaohao",
+          "zdz"
         ]
       }
     ]
@@ -4509,49 +4509,49 @@
     "groups": [
       {
         "level": 1,
-        "id": "country:United States",
-        "es": "Son de Estados Unidos",
-        "en": "Are from United States",
+        "id": "country:China",
+        "es": "Son de China",
+        "en": "Are from China",
         "players": [
-          "busio",
-          "fakegod",
-          "yeon-sean-sung",
-          "sajed"
+          "erha",
+          "heng",
+          "on",
+          "xiaohu"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Anyone's Legend:2022",
-        "es": "Jugaron en Anyone's Legend en 2022",
-        "en": "Played for Anyone's Legend in 2022",
+        "id": "teamyear:G2:2025",
+        "es": "Jugaron en G2 en 2025",
+        "en": "Played for G2 in 2025",
         "players": [
-          "xiaohao",
-          "betty",
-          "qiuqiu-zhang-ming",
-          "maple-huang-yi-tang"
+          "brokenblade",
+          "labrov",
+          "hans-sama",
+          "skewmond"
         ]
       },
       {
         "level": 3,
-        "id": "title:LCK",
-        "es": "Campeones de la LCK",
-        "en": "LCK champions",
+        "id": "title:VCS",
+        "es": "Campeones de la VCS",
+        "en": "VCS champions",
         "players": [
-          "bluffing",
-          "chovy",
-          "raptor-jeon-eo-jin",
-          "oner"
+          "callian",
+          "sansan",
+          "artemis-tran-quoc-hung",
+          "siuloong"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:LOUD:RED Canids",
-        "es": "Pasaron por LOUD y por RED Canids",
-        "en": "Played for both LOUD and RED Canids",
+        "id": "twoteams:RED Canids:paiN Gaming",
+        "es": "Pasaron por RED Canids y por paiN Gaming",
+        "en": "Played for both RED Canids and paiN Gaming",
         "players": [
-          "kaze-lucas-fe",
-          "mago",
-          "robo",
+          "titan",
+          "stepz-eloy-rodriguez",
+          "boal",
           "rabelo"
         ]
       }
@@ -4615,26 +4615,662 @@
     "groups": [
       {
         "level": 1,
-        "id": "team:BNK FEARX",
-        "es": "Juegan en BNK FEARX",
-        "en": "Play for BNK FEARX",
+        "id": "team:CTBC Flying Oyster",
+        "es": "Juegan en CTBC Flying Oyster",
+        "en": "Play for CTBC Flying Oyster",
         "players": [
-          "vincenzo-ha-seung-min",
-          "clear-song-hyeon-min",
-          "thanatos-park-seung-gyu",
-          "noah-oh-hyeon-taek"
+          "shunn",
+          "1jiang",
+          "kino",
+          "junjia"
         ]
       },
       {
         "level": 2,
-        "id": "teamyear:Oh My God:2024",
-        "es": "Jugaron en Oh My God en 2024",
-        "en": "Played for Oh My God in 2024",
+        "id": "teamyear:RED Canids:2025",
+        "es": "Jugaron en RED Canids en 2025",
+        "en": "Played for RED Canids in 2025",
         "players": [
-          "xiaofang",
-          "starry",
+          "mago",
+          "curse-rai-yamada",
+          "rabelo",
+          "kaze-lucas-fe"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LEC",
+        "es": "Campeones de la LEC",
+        "en": "LEC champions",
+        "players": [
+          "skewmond",
+          "hans-sama",
+          "trymbi",
+          "jojopyun"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Bilibili Gaming:Weibo Gaming",
+        "es": "Pasaron por Bilibili Gaming y por Weibo Gaming",
+        "en": "Played for both Bilibili Gaming and Weibo Gaming",
+        "players": [
+          "zika",
+          "weiwei",
+          "jwei",
+          "on"
+        ]
+      }
+    ]
+  },
+  "2027-01-30": {
+    "id": "2027-01-30",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Poland",
+        "es": "Son de Polonia",
+        "en": "Are from Poland",
+        "players": [
+          "trymbi",
+          "harpoon",
+          "inspired",
+          "daglas"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:ThunderTalk Gaming:2026",
+        "es": "Jugaron en ThunderTalk Gaming en 2026",
+        "en": "Played for ThunderTalk Gaming in 2026",
+        "players": [
+          "junhao",
+          "feather",
+          "ahn",
+          "ryan3"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "roles:ADC:Support",
+        "es": "Han jugado de ADC y de Support",
+        "en": "Have played ADC and Support",
+        "players": [
+          "corejj",
+          "wink",
+          "ycx",
+          "ayu-andrey-saraiva"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Cloud9:FlyQuest",
+        "es": "Pasaron por Cloud9 y por FlyQuest",
+        "en": "Played for both Cloud9 and FlyQuest",
+        "players": [
+          "palafox",
+          "impact",
+          "licorice",
+          "vulcan-philippe-laflamme"
+        ]
+      }
+    ]
+  },
+  "2027-01-31": {
+    "id": "2027-01-31",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Ground Zero Gaming",
+        "es": "Juegan en Ground Zero Gaming",
+        "en": "Play for Ground Zero Gaming",
+        "players": [
+          "uniboy",
+          "xin-ye-shang-hsin",
+          "husha",
+          "hermes-lin-you-ju"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:KT Rolster:2026",
+        "es": "Jugaron en KT Rolster en 2026",
+        "en": "Played for KT Rolster in 2026",
+        "players": [
+          "cuzz",
+          "effort",
+          "perfect-lee-seung-min",
+          "aiming"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:CBLOL",
+        "es": "Campeones de la CBLOL",
+        "en": "CBLOL champions",
+        "players": [
+          "jojo-gabriel-dzelme",
+          "wizer",
+          "redbert",
+          "duduhh"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:N",
+        "es": "Su apodo empieza por N",
+        "en": "Nickname starts with N",
+        "players": [
+          "nestea",
+          "namiru",
+          "nia-zou-guang-lu",
+          "noah-oh-hyeon-taek"
+        ]
+      }
+    ]
+  },
+  "2027-02-01": {
+    "id": "2027-02-01",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Oh My God",
+        "es": "Juegan en Oh My God",
+        "en": "Play for Oh My God",
+        "players": [
+          "banye",
+          "juhan",
           "linfeng",
-          "ppgod"
+          "haichao"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Cloud9:2024",
+        "es": "Jugaron en Cloud9 en 2024",
+        "en": "Played for Cloud9 in 2024",
+        "players": [
+          "jojopyun",
+          "thanatos-park-seung-gyu",
+          "berserker-kim-min-cheol",
+          "vulcan-philippe-laflamme"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LJL",
+        "es": "Campeones de la LJL",
+        "en": "LJL champions",
+        "players": [
+          "harp",
+          "vsta",
+          "van1",
+          "milan"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Gen.G:KT Rolster",
+        "es": "Pasaron por Gen.G y por KT Rolster",
+        "en": "Played for both Gen.G and KT Rolster",
+        "players": [
+          "kiin",
+          "doran-choi-hyeon-jun",
+          "bdd",
+          "lehends"
+        ]
+      }
+    ]
+  },
+  "2027-02-02": {
+    "id": "2027-02-02",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Team WE",
+        "es": "Juegan en Team WE",
+        "en": "Play for Team WE",
+        "players": [
+          "cube-dai-yi",
+          "wenbo-yang-wen-bo",
+          "tyrion",
+          "yxl"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Karmine Corp:2026",
+        "es": "Jugaron en Karmine Corp en 2026",
+        "en": "Played for Karmine Corp in 2026",
+        "players": [
+          "kyeahoo",
+          "caliste",
+          "yike",
+          "canna"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCO",
+        "es": "Campeones de la LCO",
+        "en": "LCO champions",
+        "players": [
+          "daystar",
+          "biopanther",
+          "whynot",
+          "scxtt"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Cloud9:Team Liquid",
+        "es": "Pasaron por Cloud9 y por Team Liquid",
+        "en": "Played for both Cloud9 and Team Liquid",
+        "players": [
+          "tactical",
+          "impact",
+          "corejj",
+          "yeon-sean-sung"
+        ]
+      }
+    ]
+  },
+  "2027-02-03": {
+    "id": "2027-02-03",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:SK Gaming",
+        "es": "Juegan en SK Gaming",
+        "en": "Play for SK Gaming",
+        "players": [
+          "wunder",
+          "3xa",
+          "lospa",
+          "zicssi"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Shopify Rebellion:2026",
+        "es": "Jugaron en Shopify Rebellion en 2026",
+        "en": "Played for Shopify Rebellion in 2026",
+        "players": [
+          "ceos",
+          "contractz",
+          "zinie",
+          "zeyzal"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:PCS",
+        "es": "Campeones de la PCS",
+        "en": "PCS champions",
+        "players": [
+          "pop9",
+          "xiaoxiang-liao-yi-xiang",
+          "kaiwing",
+          "hongsuo"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Anyone's Legend:LNG Esports",
+        "es": "Pasaron por Anyone's Legend y por LNG Esports",
+        "en": "Played for both Anyone's Legend and LNG Esports",
+        "players": [
+          "croco",
+          "maple-huang-yi-tang",
+          "ale",
+          "tarzan-lee-seung-yong"
+        ]
+      }
+    ]
+  },
+  "2027-02-04": {
+    "id": "2027-02-04",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Karmine Corp",
+        "es": "Juegan en Karmine Corp",
+        "en": "Play for Karmine Corp",
+        "players": [
+          "caliste",
+          "busio",
+          "skewmond",
+          "canna"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Nongshim RedForce:2026",
+        "es": "Jugaron en Nongshim RedForce en 2026",
+        "en": "Played for Nongshim RedForce in 2026",
+        "players": [
+          "scout",
+          "kingen",
+          "calix-syun-hyun-bin",
+          "taeyoon-kim-tae-yoon"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LLA",
+        "es": "Campeones de la LLA",
+        "en": "LLA champions",
+        "players": [
+          "lyonz",
+          "cody",
+          "josedeodo",
+          "ceo"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Bilibili Gaming:iG",
+        "es": "Pasaron por Bilibili Gaming y por iG",
+        "en": "Played for both Bilibili Gaming and iG",
+        "players": [
+          "xun",
+          "wei-yan-yang-wei",
+          "zika",
+          "jwei"
+        ]
+      }
+    ]
+  },
+  "2027-02-05": {
+    "id": "2027-02-05",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Canada",
+        "es": "Son de Canadá",
+        "en": "Are from Canada",
+        "players": [
+          "zamudo",
+          "jojopyun",
+          "massu",
+          "vulcan-philippe-laflamme"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Team WE:2023",
+        "es": "Jugaron en Team WE en 2023",
+        "en": "Played for Team WE in 2023",
+        "players": [
+          "heng",
+          "cube-dai-yi",
+          "hope-wang-jie",
+          "shanks"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCP",
+        "es": "Campeones de la LCP",
+        "en": "LCP champions",
+        "players": [
+          "kaiwing",
+          "rest",
+          "hongq",
+          "dire"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Fnatic:Team Heretics",
+        "es": "Pasaron por Fnatic y por Team Heretics",
+        "en": "Played for both Fnatic and Team Heretics",
+        "players": [
+          "trymbi",
+          "wunder",
+          "razork",
+          "jun-yoon-se-jun"
+        ]
+      }
+    ]
+  },
+  "2027-02-06": {
+    "id": "2027-02-06",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:T1",
+        "es": "Juegan en T1",
+        "en": "Play for T1",
+        "players": [
+          "zeus",
+          "faker",
+          "oner",
+          "keria"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:GIANTX:2026",
+        "es": "Jugaron en GIANTX en 2026",
+        "en": "Played for GIANTX in 2026",
+        "players": [
+          "jun-yoon-se-jun",
+          "lot",
+          "jackies",
+          "flakked"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "roles:Mid:Support",
+        "es": "Han jugado de Mid y de Support",
+        "en": "Have played Mid and Support",
+        "players": [
+          "toplop",
+          "erha",
+          "huhi",
+          "nestea"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "surname:Xu",
+        "es": "Se apellidan Xu",
+        "en": "Have the surname Xu",
+        "players": [
+          "xiaoxu",
+          "re0",
+          "sheer",
+          "hui-xu-da"
+        ]
+      }
+    ]
+  },
+  "2027-02-07": {
+    "id": "2027-02-07",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Argentina",
+        "es": "Son de Argentina",
+        "en": "Are from Argentina",
+        "players": [
+          "ceo",
+          "pan-andres-bonilla",
+          "ackerman-gabriel-aparicio",
+          "toplop"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Cloud9:2020",
+        "es": "Jugaron en Cloud9 en 2020",
+        "en": "Played for Cloud9 in 2020",
+        "players": [
+          "vulcan-philippe-laflamme",
+          "licorice",
+          "palafox",
+          "blaber"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:VCS",
+        "es": "Campeones de la VCS",
+        "en": "VCS champions",
+        "players": [
+          "artemis-tran-quoc-hung",
+          "callian",
+          "gury",
+          "sansan"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:BNK FEARX:KT Rolster",
+        "es": "Pasaron por BNK FEARX y por KT Rolster",
+        "en": "Played for both BNK FEARX and KT Rolster",
+        "players": [
+          "taeyoon-kim-tae-yoon",
+          "noah-oh-hyeon-taek",
+          "vicla",
+          "raptor-jeon-eo-jin"
+        ]
+      }
+    ]
+  },
+  "2027-02-08": {
+    "id": "2027-02-08",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:G2",
+        "es": "Juegan en G2",
+        "en": "Play for G2",
+        "players": [
+          "caps",
+          "mikyx",
+          "rooster",
+          "labrov"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:DetonatioN FocusMe:2025",
+        "es": "Jugaron en DetonatioN FocusMe en 2025",
+        "en": "Played for DetonatioN FocusMe in 2025",
+        "players": [
+          "harp",
+          "momo-sora-tobita",
+          "rayfarky",
+          "citrus"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCK",
+        "es": "Campeones de la LCK",
+        "en": "LCK champions",
+        "players": [
+          "beryl",
+          "kellin",
+          "vicla",
+          "doran-choi-hyeon-jun"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:Y",
+        "es": "Su apodo empieza por Y",
+        "en": "Nickname starts with Y",
+        "players": [
+          "yeon-sean-sung",
+          "ycx",
+          "yakkey",
+          "youngjae"
+        ]
+      }
+    ]
+  },
+  "2027-02-09": {
+    "id": "2027-02-09",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Taiwan",
+        "es": "Son de Taiwán",
+        "en": "Are from Taiwan",
+        "players": [
+          "maple-huang-yi-tang",
+          "junjia",
+          "hasu7",
+          "hongsuo"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:FlyQuest:2025",
+        "es": "Jugaron en FlyQuest en 2025",
+        "en": "Played for FlyQuest in 2025",
+        "players": [
+          "inspired",
+          "quad",
+          "gakgos",
+          "massu"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LPL",
+        "es": "Campeones de la LPL",
+        "en": "LPL champions",
+        "players": [
+          "wei-yan-yang-wei",
+          "jiejie",
+          "wenbo-yang-wen-bo",
+          "missing"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "surname:Kim",
+        "es": "Se apellidan Kim",
+        "en": "Have the surname Kim",
+        "players": [
+          "canna",
+          "kael-kim-jin-hong",
+          "sharvel",
+          "zeka-kim-geon-woo"
+        ]
+      }
+    ]
+  },
+  "2027-02-10": {
+    "id": "2027-02-10",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Vivo Keyd Stars",
+        "es": "Juegan en Vivo Keyd Stars",
+        "en": "Play for Vivo Keyd Stars",
+        "players": [
+          "wizer",
+          "jeskla",
+          "zekas",
+          "ceo"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:CTBC Flying Oyster:2026",
+        "es": "Jugaron en CTBC Flying Oyster en 2026",
+        "en": "Played for CTBC Flying Oyster in 2026",
+        "players": [
+          "shad0w",
+          "pungyeon",
+          "2274",
+          "doggo"
         ]
       },
       {
@@ -4643,22 +5279,764 @@
         "es": "Campeones de la LFL",
         "en": "LFL champions",
         "players": [
-          "skewmond",
-          "lyncas",
+          "harpoon",
           "vladi",
-          "parus"
+          "kryze",
+          "piero-kim-jung-hun"
         ]
       },
       {
         "level": 4,
-        "id": "twoteams:Cloud9:Dignitas",
-        "es": "Pasaron por Cloud9 y por Dignitas",
-        "en": "Played for both Cloud9 and Dignitas",
+        "id": "twoteams:Anyone's Legend:JD Gaming",
+        "es": "Pasaron por Anyone's Legend y por JD Gaming",
+        "en": "Played for both Anyone's Legend and JD Gaming",
         "players": [
-          "sheiden",
-          "isles",
-          "zven",
-          "palafox"
+          "flandre",
+          "ale",
+          "tarzan-lee-seung-yong",
+          "hope-wang-jie"
+        ]
+      }
+    ]
+  },
+  "2027-02-11": {
+    "id": "2027-02-11",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:GIANTX",
+        "es": "Juegan en GIANTX",
+        "en": "Play for GIANTX",
+        "players": [
+          "isma",
+          "flakked",
+          "harpoon",
+          "lot"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Hanwha Life Esports:2022",
+        "es": "Jugaron en Hanwha Life Esports en 2022",
+        "en": "Played for Hanwha Life Esports in 2022",
+        "players": [
+          "samd",
+          "willer",
+          "vsta",
+          "karis"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "roles:ADC:Support",
+        "es": "Han jugado de ADC y de Support",
+        "en": "Have played ADC and Support",
+        "players": [
+          "corejj",
+          "ycx",
+          "ayu-andrey-saraiva",
+          "wink"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Cloud9:FlyQuest",
+        "es": "Pasaron por Cloud9 y por FlyQuest",
+        "en": "Played for both Cloud9 and FlyQuest",
+        "players": [
+          "tactical",
+          "palafox",
+          "impact",
+          "licorice"
+        ]
+      }
+    ]
+  },
+  "2027-02-12": {
+    "id": "2027-02-12",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Australia",
+        "es": "Son de Australia",
+        "en": "Are from Australia",
+        "players": [
+          "srtty",
+          "fudge",
+          "fbi",
+          "biopanther"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "league:LCP",
+        "es": "Han jugado en la LCP",
+        "en": "Have played in the LCP",
+        "players": [
+          "callian",
+          "shunn",
+          "aress",
+          "shad0w"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LEC",
+        "es": "Campeones de la LEC",
+        "en": "LEC champions",
+        "players": [
+          "labrov",
+          "hylissang",
+          "carzzy",
+          "vladi"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:D",
+        "es": "Su apodo empieza por D",
+        "en": "Nickname starts with D",
+        "players": [
+          "daystar",
+          "duduhh",
+          "deokdam",
+          "denathor"
+        ]
+      }
+    ]
+  },
+  "2027-02-13": {
+    "id": "2027-02-13",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:France",
+        "es": "Son de Francia",
+        "en": "Are from France",
+        "players": [
+          "kamiloo",
+          "skeanz",
+          "isma",
+          "skewmond"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Top Esports:2020",
+        "es": "Jugaron en Top Esports en 2020",
+        "en": "Played for Top Esports in 2020",
+        "players": [
+          "369",
+          "knight-zhuo-ding",
+          "jackeylove",
+          "photic"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LTA",
+        "es": "Campeones de la LTA",
+        "en": "LTA champions",
+        "players": [
+          "inspired",
+          "impact",
+          "busio",
+          "massu"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:O",
+        "es": "Su apodo empieza por O",
+        "en": "Nickname starts with O",
+        "players": [
+          "on",
+          "oscarinin",
+          "oner",
+          "orca-kuo-cheng-han"
+        ]
+      }
+    ]
+  },
+  "2027-02-14": {
+    "id": "2027-02-14",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:FlyQuest",
+        "es": "Juegan en FlyQuest",
+        "en": "Play for FlyQuest",
+        "players": [
+          "cryogen",
+          "hwichan",
+          "tactical",
+          "yukino"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Fnatic:2022",
+        "es": "Jugaron en Fnatic en 2022",
+        "en": "Played for Fnatic in 2022",
+        "players": [
+          "wunder",
+          "hylissang",
+          "upset",
+          "razork"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "worlds",
+        "es": "Campeones del mundo",
+        "en": "World champions",
+        "players": [
+          "knight-zhuo-ding",
+          "crisp",
+          "beryl",
+          "pyosik"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:G",
+        "es": "Su apodo empieza por G",
+        "en": "Nickname starts with G",
+        "players": [
+          "gumayusi",
+          "gideon",
+          "gury",
+          "guwon"
+        ]
+      }
+    ]
+  },
+  "2027-02-15": {
+    "id": "2027-02-15",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Top Esports",
+        "es": "Juegan en Top Esports",
+        "en": "Play for Top Esports",
+        "players": [
+          "hongq",
+          "fengyue",
+          "xby",
+          "jackeylove"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Vitality:2025",
+        "es": "Jugaron en Vitality en 2025",
+        "en": "Played for Vitality in 2025",
+        "players": [
+          "lyncas",
+          "fleshy",
+          "hylissang",
+          "carzzy"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "msi",
+        "es": "Campeones del MSI",
+        "en": "MSI champions",
+        "players": [
+          "wei-yan-yang-wei",
+          "wunder",
+          "delight",
+          "meiko"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:DRX:Kiwoom DRX",
+        "es": "Pasaron por DRX y por Kiwoom DRX",
+        "en": "Played for both DRX and Kiwoom DRX",
+        "players": [
+          "frog-lee-min-hoi",
+          "willer",
+          "ucal",
+          "vincenzo-ha-seung-min"
+        ]
+      }
+    ]
+  },
+  "2027-02-16": {
+    "id": "2027-02-16",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Weibo Gaming",
+        "es": "Juegan en Weibo Gaming",
+        "en": "Play for Weibo Gaming",
+        "players": [
+          "ming-shi-sen-ming",
+          "gala",
+          "h4cker",
+          "hoya"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Fnatic:2023",
+        "es": "Jugaron en Fnatic en 2023",
+        "en": "Played for Fnatic in 2023",
+        "players": [
+          "humanoid",
+          "upset",
+          "oscarinin",
+          "noah-oh-hyeon-taek"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCO",
+        "es": "Campeones de la LCO",
+        "en": "LCO champions",
+        "players": [
+          "scxtt",
+          "biopanther",
+          "whynot",
+          "daystar"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:B",
+        "es": "Su apodo empieza por B",
+        "en": "Nickname starts with B",
+        "players": [
+          "beichuan",
+          "bulldog-lee-tae-young",
+          "booki",
+          "bull"
+        ]
+      }
+    ]
+  },
+  "2027-02-17": {
+    "id": "2027-02-17",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:iG",
+        "es": "Juegan en iG",
+        "en": "Play for iG",
+        "players": [
+          "renard",
+          "assum",
+          "elk",
+          "meiko"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Fnatic:2026",
+        "es": "Jugaron en Fnatic en 2026",
+        "en": "Played for Fnatic in 2026",
+        "players": [
+          "upset",
+          "lospa",
+          "soboro",
+          "razork"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "roles:Mid:Support",
+        "es": "Han jugado de Mid y de Support",
+        "en": "Have played Mid and Support",
+        "players": [
+          "huhi",
+          "toplop",
+          "nestea",
+          "erha"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Liiv SANDBOX:T1",
+        "es": "Pasaron por Liiv SANDBOX y por T1",
+        "en": "Played for both Liiv SANDBOX and T1",
+        "players": [
+          "clozer",
+          "burdol",
+          "teddy",
+          "effort"
+        ]
+      }
+    ]
+  },
+  "2027-02-18": {
+    "id": "2027-02-18",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Dignitas",
+        "es": "Juegan en Dignitas",
+        "en": "Play for Dignitas",
+        "players": [
+          "ignar",
+          "photon",
+          "palafox",
+          "denathor"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:GIANTX:2026",
+        "es": "Jugaron en GIANTX en 2026",
+        "en": "Played for GIANTX in 2026",
+        "players": [
+          "jackies",
+          "jun-yoon-se-jun",
+          "noah-oh-hyeon-taek",
+          "lot"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:PCS",
+        "es": "Campeones de la PCS",
+        "en": "PCS champions",
+        "players": [
+          "hermes-lin-you-ju",
+          "pop9",
+          "husha",
+          "kaiwing"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:KT Rolster:Nongshim RedForce",
+        "es": "Pasaron por KT Rolster y por Nongshim RedForce",
+        "en": "Played for both KT Rolster and Nongshim RedForce",
+        "players": [
+          "deft",
+          "gideon",
+          "deokdam",
+          "jiwoo"
+        ]
+      }
+    ]
+  },
+  "2027-02-19": {
+    "id": "2027-02-19",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:LGD Gaming",
+        "es": "Juegan en LGD Gaming",
+        "en": "Play for LGD Gaming",
+        "players": [
+          "weiwei",
+          "crisp",
+          "heng",
+          "burdol"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:FlyQuest:2024",
+        "es": "Jugaron en FlyQuest en 2024",
+        "en": "Played for FlyQuest in 2024",
+        "players": [
+          "quad",
+          "busio",
+          "inspired",
+          "massu"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:VCS",
+        "es": "Campeones de la VCS",
+        "en": "VCS champions",
+        "players": [
+          "callian",
+          "pout",
+          "siuloong",
+          "sansan"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Gen.G:KT Rolster",
+        "es": "Pasaron por Gen.G y por KT Rolster",
+        "en": "Played for both Gen.G and KT Rolster",
+        "players": [
+          "kellin",
+          "kiin",
+          "doran-choi-hyeon-jun",
+          "cuzz"
+        ]
+      }
+    ]
+  },
+  "2027-02-20": {
+    "id": "2027-02-20",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:CTBC Flying Oyster",
+        "es": "Juegan en CTBC Flying Oyster",
+        "en": "Play for CTBC Flying Oyster",
+        "players": [
+          "junjia",
+          "shad0w",
+          "kino",
+          "1jiang"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "league:CBLOL",
+        "es": "Han jugado en la CBLOL",
+        "en": "Have played in the CBLOL",
+        "players": [
+          "samd",
+          "sanghyeon",
+          "curse-rai-yamada",
+          "feisty"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LPL",
+        "es": "Campeones de la LPL",
+        "en": "LPL champions",
+        "players": [
+          "xqw",
+          "meiko",
+          "sheer",
+          "creme"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:Z",
+        "es": "Su apodo empieza por Z",
+        "en": "Nickname starts with Z",
+        "players": [
+          "zhuo",
+          "zest-kim-dong-min",
+          "zzk-kwon-hee-won",
+          "zinie"
+        ]
+      }
+    ]
+  },
+  "2027-02-21": {
+    "id": "2027-02-21",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Team Heretics",
+        "es": "Juegan en Team Heretics",
+        "en": "Play for Team Heretics",
+        "players": [
+          "hype-byeon-jeong-hyeon",
+          "razork",
+          "jackies",
+          "serin"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:T1:2025",
+        "es": "Jugaron en T1 en 2025",
+        "en": "Played for T1 in 2025",
+        "players": [
+          "doran-choi-hyeon-jun",
+          "keria",
+          "faker",
+          "oner"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCP",
+        "es": "Campeones de la LCP",
+        "en": "LCP champions",
+        "players": [
+          "doggo",
+          "hizto",
+          "pun",
+          "eddie"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Ninjas in Pyjamas.CN:Top Esports",
+        "es": "Pasaron por Ninjas in Pyjamas.CN y por Top Esports",
+        "en": "Played for both Ninjas in Pyjamas.CN and Top Esports",
+        "players": [
+          "niket",
+          "fengyue",
+          "zhuo",
+          "photic"
+        ]
+      }
+    ]
+  },
+  "2027-02-22": {
+    "id": "2027-02-22",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Japan",
+        "es": "Son de Japón",
+        "en": "Are from Japan",
+        "players": [
+          "marble",
+          "washidai",
+          "rayfarky",
+          "kakkun"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Ninjas in Pyjamas.CN:2026",
+        "es": "Jugaron en Ninjas in Pyjamas.CN en 2026",
+        "en": "Played for Ninjas in Pyjamas.CN in 2026",
+        "players": [
+          "assum",
+          "fengyue",
+          "zhuo",
+          "photic"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "roles:ADC:Support",
+        "es": "Han jugado de ADC y de Support",
+        "en": "Have played ADC and Support",
+        "players": [
+          "corejj",
+          "wink",
+          "ayu-andrey-saraiva",
+          "ycx"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "initial:E",
+        "es": "Su apodo empieza por E",
+        "en": "Nickname starts with E",
+        "players": [
+          "effort",
+          "erha",
+          "eddie",
+          "enga"
+        ]
+      }
+    ]
+  },
+  "2027-02-23": {
+    "id": "2027-02-23",
+    "groups": [
+      {
+        "level": 1,
+        "id": "team:Gen.G",
+        "es": "Juegan en Gen.G",
+        "en": "Play for Gen.G",
+        "players": [
+          "siwoo",
+          "ruler",
+          "sharvel",
+          "chovy"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Top Esports:2026",
+        "es": "Jugaron en Top Esports en 2026",
+        "en": "Played for Top Esports in 2026",
+        "players": [
+          "creme",
+          "jackeylove",
+          "fengyue",
+          "zhuo"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LJL",
+        "es": "Campeones de la LJL",
+        "en": "LJL champions",
+        "players": [
+          "harp",
+          "milan",
+          "washidai",
+          "vsta"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:Vivo Keyd Stars:paiN Gaming",
+        "es": "Pasaron por Vivo Keyd Stars y por paiN Gaming",
+        "en": "Played for both Vivo Keyd Stars and paiN Gaming",
+        "players": [
+          "boal",
+          "prodelta",
+          "trymbi",
+          "wizer"
+        ]
+      }
+    ]
+  },
+  "2027-02-24": {
+    "id": "2027-02-24",
+    "groups": [
+      {
+        "level": 1,
+        "id": "country:Taiwan",
+        "es": "Son de Taiwán",
+        "en": "Are from Taiwan",
+        "players": [
+          "woody",
+          "mission",
+          "pop9",
+          "rwei"
+        ]
+      },
+      {
+        "level": 2,
+        "id": "teamyear:Bilibili Gaming:2026",
+        "es": "Jugaron en Bilibili Gaming en 2026",
+        "en": "Played for Bilibili Gaming in 2026",
+        "players": [
+          "knight-zhuo-ding",
+          "bin-chen-ze-bin",
+          "on",
+          "flandre"
+        ]
+      },
+      {
+        "level": 3,
+        "id": "title:LCS",
+        "es": "Campeones de la LCS",
+        "en": "LCS champions",
+        "players": [
+          "morgan",
+          "ignar",
+          "brokenblade",
+          "fbi"
+        ]
+      },
+      {
+        "level": 4,
+        "id": "twoteams:LOUD:paiN Gaming",
+        "es": "Pasaron por LOUD y por paiN Gaming",
+        "en": "Played for both LOUD and paiN Gaming",
+        "players": [
+          "ceos",
+          "robo",
+          "tinowns",
+          "rabelo"
         ]
       }
     ]
